@@ -1,86 +1,166 @@
 <!doctype html>
 <html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>EduLab · Thấu kính | Phòng mô phỏng dành cho giáo viên</title>
+<title>EduLab · Thấu kính | Tự luyện dựng ảnh qua thấu kính</title>
 <style>
 :root{--navy:#123f69;--blue:#16578a;--cyan:#0b9ca6;--line:#ccdfe8;--paper:#f0f6fa;--ink:#14324a;--muted:#527087;--amber:#efb74b;--red:#ee5d68;--green:#168873}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);font:16px/1.45 system-ui,-apple-system,"Segoe UI",Arial,sans-serif;color:var(--ink)}button,input,select{font:inherit}button{cursor:pointer}button:focus-visible,input:focus-visible{outline:3px solid #74dbe5;outline-offset:2px}header{background:#174c7d;color:white;box-shadow:0 4px 18px #0d41632a}.head{max-width:1530px;margin:auto;display:flex;align-items:center;gap:17px;padding:11px 24px}.logo{width:60px;height:60px;object-fit:contain;background:white;border-radius:50%;padding:2px}.school{font-weight:850;font-size:clamp(17px,1.7vw,26px);letter-spacing:.2px;line-height:1.25}.sub{font-size:13px;font-weight:650;color:#d7e9f9;margin-top:3px}.headright{margin-left:auto;display:flex;align-items:center;gap:9px;flex-wrap:wrap}.smallcap{border:1px solid #ffffff60;padding:8px 11px;border-radius:10px;font-size:12px;font-weight:800;white-space:nowrap}.head-btn{border:1px solid #c8e3f59c;background:#ffffff1c;color:white;padding:10px 13px;border-radius:10px;font-weight:750}.wrap{max-width:1510px;padding:19px 24px 44px;margin:auto}.nav{display:flex;gap:9px;flex-wrap:wrap;margin-bottom:14px}.nav button{background:white;color:#21465f;padding:12px 17px;border:1px solid var(--line);border-radius:11px;font-weight:800;min-height:48px}.nav button.active{background:#086f81;border-color:#086f81;color:white;box-shadow:0 3px 10px #007f8840}.pane{display:none}.pane.active{display:block}.titlerow{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin:0 0 12px}.title{margin:0;font-weight:850;font-size:clamp(22px,2.4vw,32px);line-height:1.15}.lead{margin:5px 0 0;color:var(--muted);font-size:15px}.controls{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:10px 0 12px}.control-label{font-weight:800;font-size:13px;color:#305470;margin-right:1px}.btn{min-height:43px;padding:9px 14px;border-radius:11px;border:1px solid #b6d4df;background:#fff;color:#234c67;font-weight:750;transition:background .1s}.btn.active{background:#0b7893;color:#fff;border-color:#0b7893}.btn.primary{background:#087f84;color:#fff;border-color:#087f84}.btn.secondary{background:#ebf6fb}.btn.warn{background:#fce9d7;color:#8c4e12;border-color:#f2cb93}.btn:disabled{opacity:.48;cursor:not-allowed}.workarea{background:#fff;border:1px solid #c5dce6;border-radius:17px;overflow:hidden;box-shadow:0 8px 26px #185a7410}.board{position:relative;background:#0a1d32;overflow:auto;overscroll-behavior-x:contain}.board svg{display:block;width:100%;height:auto;min-width:710px;max-height: min(65vh,690px);aspect-ratio:1200/620;touch-action:pan-x;user-select:none}.board svg.drag-mode{touch-action:none}.hint{font-size:14px;padding:11px 16px;color:#276079;background:#ebf6fa;border-top:1px solid #d5eaf1}.status{font-size:15px;padding:13px 17px;background:#fff;border-top:1px solid #e1edf3;display:flex;gap:12px;align-items:center;flex-wrap:wrap}.status strong{color:#0b7180}.row2{display:grid;grid-template-columns:minmax(280px,1fr) minmax(280px,1fr);gap:12px}.info{border:1px solid #d5e5eb;background:white;border-radius:12px;padding:14px 17px;margin-top:12px}.info h3{margin:0 0 8px;font-size:16px}.info p{margin:3px 0;color:#3a5f78}.badge{display:inline-flex;align-items:center;gap:6px;background:#e8f6f5;border:1px solid #c9e7e7;border-radius:7px;color:#0b727b;padding:5px 9px;font-weight:800;font-size:13px}.sliderline{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.sliderline input{width:clamp(145px,18vw,250px);accent-color:#0c8d9e}.measure{font-weight:900;white-space:nowrap;color:#086e87;min-width:58px}.fieldset{border:1px solid #d5e5eb;border-radius:12px;padding:8px 12px;margin:7px 0;display:flex;gap:9px;flex-wrap:wrap;align-items:center}.fieldset legend{font-weight:850;color:#345774;font-size:13px;padding:0 5px}.config{padding:10px 16px 4px}.tip{font-size:14px;color:#41637b}.seg{display:flex;gap:7px;flex-wrap:wrap}.count{font-weight:800;color:#0b7088}.four{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;margin-top:9px}.metric{background:#f1f8fa;border:1px solid #dcebf1;border-radius:10px;padding:10px 13px}.metric b{display:block;color:#4d7184;font-size:12px}.metric strong{font-size:17px;color:#18465f}.screen-control{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.fancy{appearance:none;width:19px;height:19px;accent-color:#0c8990}.mobile-hint{display:none}.foot{margin-top:20px;color:#66849a;font-size:13px;text-align:center}svg text{font-family:Arial,"Segoe UI",sans-serif;paint-order:stroke fill}.board:fullscreen{background:#071a2f;padding:1.5vh;display:flex;align-items:center;justify-content:center}.board:fullscreen svg{width:100%;height:96vh;max-height:none;min-width:0;object-fit:contain}#projectionArea:fullscreen+.hint{display:none}
 @media(max-width:740px){.head{padding:9px 12px;gap:9px}.logo{width:43px;height:43px}.school{font-size:14px}.sub{font-size:10px}.headright .smallcap{display:none}.head-btn{font-size:11px;padding:6px}.wrap{padding:10px}.nav{display:grid;grid-template-columns:repeat(2,1fr);gap:6px}.nav button{min-height:42px;padding:8px 5px;font-size:12px}.titlerow{display:block}.title{font-size:22px}.controls{gap:6px}.controls .btn,.seg .btn{font-size:13px;padding:7px 9px;min-height:40px}.mobile-hint{display:block}.row2{grid-template-columns:1fr}.four{grid-template-columns:repeat(2,minmax(0,1fr))}.metric strong{font-size:15px}.info{padding:12px}.board svg{min-width:710px}.fieldset{padding:8px}}
 
-/* Teacher-only image formation lab: reduced visual clutter on projector. */
-.lab-inspection{padding:11px 16px;display:grid;grid-template-columns:1fr 260px;gap:14px;align-items:center;background:#eaf3f7;border-top:1px solid #c8dce5}
-.lab-inspection strong{color:#154d65;font-size:15px}.lab-inspection p{color:#426377;font-size:14px;margin:5px 0 0}
-.lab-inspection svg{width:260px;max-width:100%;background:#091d2e;border:2px solid #8aacbd;border-radius:10px;box-shadow:inset 0 0 20px #56ceff25}
-@media(max-width:740px){.lab-inspection{grid-template-columns:1fr}.lab-inspection svg{width:100%;max-width:280px}}
-.experiment-header{display:flex;align-items:center;flex-wrap:wrap;justify-content:space-between;gap:8px}
-.experiment-opts{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
-.experiment-readout{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;margin:10px 0 0}
-.experiment-readout div{background:#edf7fb;border:1px solid #cee4ea;border-radius:10px;padding:10px 12px}
-.experiment-readout b{display:block;font-size:12px;color:#4a6c7c}
-.experiment-readout strong{font-size:17px;color:#124c64}
-.experiment-board svg [data-lab-drag]{cursor:ew-resize;touch-action:none}
-.experiment-board svg .lab-screen-label{pointer-events:none}
-.experiment-opts label{display:inline-flex;align-items:center;gap:7px;border:1px solid #d7e7ee;border-radius:10px;padding:8px 10px;font-size:14px;background:#fff;font-weight:650}
-.teacher-hint{background:#edf8fa;border-left:4px solid #1a96a2;border-radius:8px;padding:10px 13px;margin:8px 0 12px;color:#254e61;font-size:14px}
-@media(max-width:740px){.experiment-readout{grid-template-columns:repeat(2,minmax(0,1fr))}.experiment-readout strong{font-size:15px}.experiment-opts{gap:5px}}
-
 @media print{header,.nav,.controls,.config,.foot{display:none!important}.wrap{padding:0}.pane{display:block}.board svg{min-width:0!important}body{background:white}}
+
+.guide{background:#f8fdff;border:1px solid #c5e0e8;border-left:4px solid #087f84;border-radius:12px;padding:12px 16px;margin-bottom:14px}
+.start-note{margin:0 0 10px;color:var(--ink)}
+.guide>summary{font-size:16px}
+.guide>summary:focus-visible{outline:3px solid #74dbe5;outline-offset:4px;border-radius:3px}
+.guide>summary+ol{margin-top:9px}
+.guide ol{margin:0;padding-left:1.35rem}
+.guide li+li{margin-top:5px}
+.guide details{margin-top:9px}
+.guide summary{cursor:pointer;color:#0b6977;font-weight:750}
+.guide p{margin:7px 0 0}
+.four[hidden]{display:none}
+#raysSvg [data-laser]{touch-action:none}
+#raysSvg [data-laser="move"],#raysSvg [data-laser="angle"]{cursor:ns-resize}
+#raysSvg [data-laser="power"]{cursor:pointer}
+@media(max-width:740px){.nav{grid-template-columns:1fr}.guide{padding:10px 12px}}
+.prediction{margin:10px 0 12px;padding:11px 14px;border:1px solid #bedbe6;border-radius:12px;background:#fff}
+.prediction label{display:block;margin-bottom:7px;font-weight:750}
+.prediction-controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.prediction select{min-width:0;max-width:100%;flex:1 1 260px;padding:9px;border:1px solid #8eb9c8;border-radius:8px;color:var(--ink);background:white}
+.prediction select:focus-visible{outline:3px solid #74dbe5;outline-offset:2px}
+.prediction p{margin:7px 0 0;color:#315a71}
+.prediction p:empty{display:none}
+.status{background:#f4fcfd}
+.laser-controls{padding:12px;margin:12px 0;background:#f2fbfe;border:1px solid #b8dbe8;border-radius:13px}
+.laser-controls h2{margin:0 0 9px;font-size:17px}
+.laser-control-grid{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,215px),1fr))}
+.laser-control{display:flex;flex-direction:column;align-items:flex-start;gap:4px;padding:10px 12px;border:1px solid #c5dde7;border-radius:10px;background:#fff;min-width:0}
+.laser-control label,.laser-control h3{font-size:15px;font-weight:800;margin:0}
+.laser-control p,.laser-direct p{font-size:14px;color:#365a70;margin:0}
+.laser-control input[type=range]{width:100%;min-height:34px;margin:0;accent-color:#087f84}
+.laser-control .measure{font-size:14px;white-space:normal}
+.laser-control .btn{margin-top:5px}
+.laser-direct{margin-top:9px}
+.laser-direct summary{font-size:14px;font-weight:750;color:#0b6977;cursor:pointer}
+.laser-direct ul{margin:7px 0;padding-left:1.25rem;font-size:14px}
 </style></head>
 <body>
 <header><div class="head"><img src="data:image/jpeg;base64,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" class="logo" alt="Logo Trường THCS Hùng Vương"><div><div class="school">TRƯỜNG THCS HÙNG VƯƠNG</div><div class="sub">EduLab · PHÒNG HỌC KHTN 9 – CÔ LIÊN PHƯƠNG</div></div><div class="headright"><span class="smallcap">BÀI 8 · THẤU KÍNH</span><button class="head-btn" id="fullBtn">⛶ Phóng to hình</button></div></div></header>
 <main class="wrap">
-<nav class="nav" aria-label="Chọn nội dung trình chiếu"><button data-tab="rays" class="active">1. Hai tia sáng đặc biệt</button><button data-tab="point">2. Dựng ảnh điểm S</button><button data-tab="object">3. Dựng ảnh vật AB</button><button data-tab="screen">4. Thí nghiệm màn hứng</button><button data-tab="lab">5. Phòng thí nghiệm tạo ảnh</button></nav>
-<section class="pane active" id="pane-rays"><div class="titlerow"><div><h1 class="title">Tìm hiểu đường truyền của hai tia sáng đặc biệt</h1><p class="lead">Chọn thấu kính và dạng tia. Có thể kéo thân laser để dịch nguồn và xoay núm trên đèn để quan sát.</p></div></div>
-<div class="controls"><span class="control-label">Loại thấu kính</span><button data-ray-lens="conv" class="btn active">Hội tụ</button><button data-ray-lens="div" class="btn">Phân kì</button><span class="control-label">Dạng tia</span><button data-kind="parallel" class="btn active">Tới song song Δ</button><button data-kind="center" class="btn">Qua quang tâm O</button><button class="btn secondary" id="alignRay">Căn tia đúng</button></div>
-<div class="workarea"><div id="projectionArea" class="board"><svg id="raysSvg" viewBox="0 0 1200 620" aria-label="Mô phỏng tia sáng đặc biệt qua thấu kính" role="img"></svg></div><div class="hint"><b>Điều khiển:</b> Kéo thân laser lên/xuống; kéo núm xoay trên thân để đổi hướng. Nhấn công tắc ⏻ trên đèn để bật/tắt tia đỏ. <span class="mobile-hint">Trên điện thoại, vuốt ngang vùng hình nếu cần.</span></div><div class="status" id="rayStatus" aria-live="polite"></div></div>
-<div class="controls"><button class="btn" id="incidentOnly">Chỉ tia tới</button><button class="btn primary" id="bothRays">Hiện tia tới và tia ló</button><label class="screen-control"><input class="fancy" type="checkbox" id="showExtension">Hiện đường kéo dài (kính phân kì)</label></div>
-<div class="info"><h3>Gợi ý khai thác trên lớp</h3><p>Cho học sinh dự đoán hướng tia ló trước khi bật nguồn. Với thấu kính hội tụ, tia tới song song trục chính cho tia ló đi qua <b>F′ bên phải</b>; với thấu kính phân kì, đường kéo dài của tia ló đi qua <b>F bên trái</b>. Tia đi qua quang tâm O truyền thẳng trong mô hình thấu kính mỏng.</p></div></section>
-<section class="pane" id="pane-point"><div class="titlerow"><div><h2 class="title">Dựng ảnh S′ của điểm sáng S</h2><p class="lead">Giáo viên hiện lần lượt hai tia sáng, đường kéo dài (nếu có) và giao điểm xác định ảnh S′.</p></div></div>
-<div class="controls"><button class="btn active" data-pointcase="convReal">Hội tụ · ảnh thật</button><button class="btn" data-pointcase="convVirtual">Hội tụ · ảnh ảo</button><button class="btn" data-pointcase="divVirtual">Phân kì · ảnh ảo</button><button class="btn" data-pointcase="focal">Hội tụ · d = f</button></div>
-<div class="workarea"><div class="board"><svg id="pointSvg" viewBox="0 0 1200 620" role="img" aria-label="Dựng ảnh S phẩy của điểm sáng S"></svg></div><div class="status" id="pointStatus"></div></div>
-<div class="controls"><button class="btn" id="pointPrev">← Bước trước</button><button class="btn primary" id="pointNext">Bước tiếp theo →</button><button class="btn secondary" id="pointAll">Hiện toàn bộ hình</button><button class="btn" id="pointReset">Vẽ lại từ đầu</button><span id="pointStepLabel" class="badge">Bước 0/4</span></div>
-<div class="info"><h3>Nội dung cần nhấn mạnh</h3><p>Ảnh thật là giao điểm của các tia ló thật. Ảnh ảo là giao điểm các đường kéo dài của tia ló. Với thấu kính hội tụ khi d = f, các tia ló song song và ảnh ở vô cực, không có ảnh tại vị trí hữu hạn.</p></div></section>
-<section class="pane" id="pane-object"><div class="titlerow"><div><h2 class="title">Dựng ảnh A′B′ và khảo sát vị trí vật</h2><p class="lead">Vật sáng AB màu xanh; <b>ảnh A′B′ màu vàng</b>. Giáo viên có thể bật/tắt riêng ảnh, tia dựng và kí hiệu để hướng dẫn học sinh dự đoán trước khi quan sát kết quả.</p></div></div>
-<div class="controls"><span class="control-label">Thấu kính</span><button class="btn active" data-object-lens="conv">Hội tụ</button><button class="btn" data-object-lens="div">Phân kì</button><span class="control-label">Tình huống nhanh</span><button class="btn" data-preset="30">d = 30 cm</button><button class="btn" data-preset="24">d = 2f</button><button class="btn" data-preset="12">d = f</button><button class="btn" data-preset="8">d = 8 cm</button></div>
-<div class="controls"><div class="sliderline"><label class="control-label" for="objectD">Khoảng cách vật d</label><button class="btn" id="dMinus" aria-label="Giảm 1 cm">−</button><input id="objectD" type="range" min="5" max="40" step="1" value="30"><button class="btn" id="dPlus" aria-label="Tăng 1 cm">+</button><span class="measure" id="dVal">30 cm</span></div><div class="sliderline"><label class="control-label" for="objectF">Tiêu cự f</label><input id="objectF" type="range" min="8" max="18" step="1" value="12"><span class="measure" id="fVal">12 cm</span></div></div>
-<div class="workarea"><div class="board"><svg id="objectSvg" viewBox="0 0 1200 620" role="img" aria-label="Vật sáng AB và ảnh A phẩy B phẩy qua thấu kính"></svg></div><div class="status" id="objectStatus"></div></div>
-<div class="controls"><label class="screen-control"><input id="showObjectRays" type="checkbox" class="fancy" checked>Hiện các tia dựng ảnh</label><label class="screen-control"><input id="showObjectLabels" type="checkbox" class="fancy" checked>Hiện kí hiệu</label><label class="screen-control"><input id="showObjectImage" type="checkbox" class="fancy" checked>Hiện ảnh A′B′</label><button class="btn" id="resetObject">Khôi phục tình huống ban đầu</button></div><div class="four" id="objectMetrics"></div></section>
-<section class="pane" id="pane-screen"><div class="titlerow"><div><h2 class="title">Thí nghiệm vật – thấu kính – màn hứng ảnh</h2><p class="lead">Tự dịch chuyển màn để tìm ảnh thật. So sánh với những trường hợp chỉ tạo ảnh ảo.</p></div></div>
-<div class="controls"><span class="control-label">Trường hợp</span><button class="btn active" data-screen-case="convReal">Hội tụ · d &gt; f</button><button class="btn" data-screen-case="convVirtual">Hội tụ · d &lt; f</button><button class="btn" data-screen-case="divVirtual">Phân kì</button><label class="screen-control"><input id="eyeMode" type="checkbox" class="fancy">Chế độ quan sát bằng mắt</label></div>
-<div class="workarea"><div class="board"><svg id="screenSvg" viewBox="0 0 1200 620" role="img" aria-label="Thí nghiệm ảnh thật và ảnh ảo với màn hứng"></svg></div><div class="status" id="screenStatus"></div></div>
-<div class="controls"><div class="sliderline"><label class="control-label" for="screenPos">Vị trí màn cách kính</label><button class="btn" id="screenMinus">−</button><input id="screenPos" type="range" min="2" max="49" step="1" value="30"><button class="btn" id="screenPlus">+</button><span class="measure" id="screenVal">30 cm</span></div><button class="btn secondary" id="screenReset">Đặt lại thí nghiệm</button></div>
-<div class="info"><h3>Điểm cần làm rõ cho học sinh</h3><p>Ảnh thật có thể hứng rõ trên màn đặt đúng vị trí. Ảnh ảo không thể hứng được trên màn; muốn nhận biết ảnh ảo, cần quan sát qua thấu kính. Màn đặt sai vị trí tạo ảnh thật chỉ cho vệt sáng mờ, không phải ảnh rõ nét.</p></div></section>
+<p class="start-note">Em hãy lần lượt chọn từng thẻ để trải nghiệm với thấu kính và mở hướng dẫn khi cần.</p>
+<nav class="nav" aria-label="Chọn nội dung tự luyện">
+<button data-tab="rays" class="active" aria-pressed="true">1. Hai tia sáng đặc biệt</button>
+<button data-tab="point" aria-pressed="false">2. Ảnh của điểm sáng</button>
+<button data-tab="object" aria-pressed="false">3. Ảnh của vật AB</button>
+</nav>
+<p class="mobile-hint">Trên điện thoại, vuốt ngang vùng hình để xem toàn bộ sơ đồ.</p>
+<section class="pane active" id="pane-rays"><div class="titlerow"><div><h1 class="title">Tìm hiểu đường truyền của hai tia sáng đặc biệt</h1></div></div>
 
-<section class="pane" id="pane-lab">
- <div class="titlerow"><div><h2 class="title">Phòng thí nghiệm tạo ảnh của vật AB</h2><p class="lead">Lắp đặt vật sáng AB – thấu kính – màn trên giá quang học. Dịch chuyển trực tiếp vật và màn để tìm ảnh thật rõ nét; thay thấu kính để kiểm tra ảnh ảo.</p></div></div>
- <div class="controls experiment-opts">
-  <span class="control-label">Loại thấu kính</span>
-  <button type="button" class="btn active" data-lab-lens="conv">Hội tụ</button>
-  <button type="button" class="btn" data-lab-lens="div">Phân kì</button>
-  <label><input type="checkbox" class="fancy" id="labPower" checked> Bật vật sáng AB</label>
-  <label><input type="checkbox" class="fancy" id="labEye"> Quan sát bằng mắt (không đặt màn)</label>
- </div>
- <div class="controls experiment-opts">
-  <label><input type="checkbox" class="fancy" id="labRays" checked> Hiện đường truyền tia sáng</label>
-  <label><input type="checkbox" class="fancy" id="labOverlay"> Hiện hình dựng A′B′</label>
-  <span class="sliderline"><label class="control-label" for="labF">Tiêu cự</label><input id="labF" type="range" min="8" max="16" value="12" step="1"><span class="measure" id="labFVal">12 cm</span></span>
-  <button type="button" class="btn secondary" id="labPresetReal">Mẫu ảnh thật</button>
-  <button type="button" class="btn secondary" id="labPresetVirtual">Mẫu ảnh ảo</button>
-  <button type="button" class="btn" id="labReset">Đặt lại</button>
- </div>
- <div class="workarea"><div class="board experiment-board" id="labProjectionArea"><svg id="labSvg" viewBox="0 0 1200 620" role="img" aria-label="Phòng thí nghiệm tương tác tạo ảnh qua thấu kính với vật sáng AB, thấu kính, màn hứng ảnh và đường truyền ánh sáng"></svg></div>
-  <div class="hint"><b>Thao tác trực tiếp:</b> <b>Kéo vật AB màu xanh</b> sang trái/phải để đổi khoảng cách vật. <b>Kéo màn bạc</b> ở bên phải để tìm ảnh rõ. Có thể thay đổi tiêu cự, loại thấu kính hoặc chuyển sang quan sát bằng mắt. Trên điện thoại, kéo chính vật hoặc màn; vuốt ở vùng trống để xem toàn bộ hình.</div>
-  <div class="status" id="labStatus" aria-live="polite"></div>
-  <div class="lab-inspection"><div><strong id="labPreviewHeading">Cửa sổ quan sát màn hứng</strong><p id="labPreviewText">Di chuyển màn để tìm ảnh rõ nét.</p></div><svg id="labPreview" viewBox="0 0 260 142" role="img" aria-label="Khung phóng to kết quả quan sát trên màn hứng ảnh"></svg></div>
- </div>
- <div class="experiment-readout" aria-live="polite">
-  <div><b>Khoảng cách vật d</b><strong id="labDText">30 cm</strong></div>
-  <div><b>Tiêu cự f</b><strong id="labFText">12 cm</strong></div>
-  <div><b>Vị trí ảnh</b><strong id="labImageText">20 cm</strong></div>
-  <div><b>Kết quả thực nghiệm</b><strong id="labResultText">Màn chưa đúng</strong></div>
- </div>
- <div class="info"><h3>Cách khai thác trên lớp</h3><p><b>Thử nghiệm 1:</b> Với kính hội tụ, chọn d = 30 cm và f = 12 cm. Dịch màn đến khoảng 20 cm để quan sát ảnh thật A′B′ ngược chiều vật, rõ nét. <b>Thử nghiệm 2:</b> Đưa vật vào trong tiêu cự hoặc thay kính phân kì, di chuyển màn và nhận xét vì sao không hứng được ảnh ảo; sau đó bật chế độ quan sát bằng mắt. <b>Lưu ý:</b> Nét vẽ A′B′ khi bật “Hiện hình dựng” là lớp hỗ trợ giải thích hình học, không đồng nghĩa với ảnh hứng được trên màn.</p></div>
+<details class="guide">
+<summary>Hướng dẫn quan sát hai tia sáng đặc biệt</summary>
+<ol>
+<li>Chọn <b>Hội tụ</b> và <b>Tia tới song song với trục chính Δ</b> (Δ là trục chính). Kéo thanh <b>Độ cao của đèn laser</b> tới <b>8 cm phía trên trục chính</b>. Bấm <b>Chỉ hiện tia tới</b>, dự đoán hướng tia ló, rồi bấm <b>Hiện tia tới và tia ló</b>. Theo dõi tia ló cắt trục chính tại điểm nào.</li>
+<li>Giữ dạng tia trên, đổi độ cao laser thành <b>6 cm phía dưới trục chính</b> và kéo <b>Vị trí thấu kính</b> tới <b>10 cm sang phải</b>. Quan sát quang tâm O, hai tiêu điểm và đường truyền của tia. Chọn tiếp <b>Phân kì</b>, chọn phương án dự đoán, bấm <b>Hiện tia tới và tia ló</b> rồi tích <b>Hiện đường kéo dài của tia ló</b>. Tìm điểm mà nét đứt đi qua.</li>
+<li>Chọn <b>Tia tới đi qua quang tâm O</b>, bấm <b>Hiện tia tới và tia ló</b> rồi lần lượt thử với hai loại kính. Mỗi khi đổi loại kính, bấm lại nút hiện tia. So sánh hướng tia tới và tia ló.</li>
+</ol>
+</details>
+<div class="controls"><span class="control-label">Loại thấu kính</span><button data-ray-lens="conv" class="btn active">Hội tụ</button><button data-ray-lens="div" class="btn">Phân kì</button><span class="control-label">Hướng của tia tới</span><button data-kind="parallel" class="btn active">Tia tới song song với trục chính Δ</button><button data-kind="center" class="btn">Tia tới đi qua quang tâm O</button><button class="btn secondary" id="alignRay">Căn lại hướng của tia tới</button></div>
+
+<div class="controls">
+<div class="sliderline"><label class="control-label" for="rayLensPosition">Vị trí thấu kính</label><input id="rayLensPosition" type="range" min="-14" max="14" step="1" value="0"><output class="measure" id="rayLensPositionValue" for="rayLensPosition">Ở giữa</output></div>
+</div>
+<div class="controls"><button class="btn" id="incidentOnly">Chỉ hiện tia tới</button><button class="btn primary" id="bothRays">Hiện tia tới và tia ló</button><label class="screen-control"><input class="fancy" type="checkbox" id="showExtension">Hiện đường kéo dài của tia ló</label></div>
+<div class="prediction" aria-label="Câu hỏi dự đoán">
+<label id="rayQuestion" for="rayAnswer"></label>
+<div class="prediction-controls">
+<select id="rayAnswer" aria-describedby="rayFeedback"></select>
+<button class="btn secondary" id="rayCheck" type="button">Kiểm tra câu trả lời</button>
+</div>
+<p id="rayFeedback" aria-live="polite"></p>
+</div>
+<section class="laser-controls" aria-labelledby="laserControlsTitle">
+<h2 id="laserControlsTitle">Điều khiển đèn laser</h2>
+<div class="laser-control-grid">
+<div class="laser-control">
+<label for="laserHeight">Độ cao của đèn laser</label>
+<p id="laserHeightHelp">Kéo sang phải để nâng đèn, kéo sang trái để hạ đèn.</p>
+<input id="laserHeight" type="range" min="-14" max="15" step="1" value="8" aria-describedby="laserHeightHelp">
+<output class="measure" id="laserHeightValue" for="laserHeight">8 cm phía trên trục chính</output>
+</div>
+<div class="laser-control">
+<label for="laserAngle">Góc xoay của đèn laser</label>
+<p id="laserAngleHelp">Kéo sang trái để ngẩng đèn, kéo sang phải để chúc đèn xuống. Ở 0°, đèn chiếu ngang.</p>
+<input id="laserAngle" type="range" min="-28" max="28" step="0.5" value="0" aria-describedby="laserAngleHelp">
+<output class="measure" id="laserAngleValue" for="laserAngle">0° (chiếu ngang)</output>
+</div>
+<div class="laser-control">
+<h3>Nguồn sáng</h3>
+<p id="laserPowerHelp">Bật đèn để quan sát tia tới và tia ló. Bấm lần nữa để tắt.</p>
+<button class="btn primary" type="button" id="laserPower" aria-controls="raysSvg" aria-describedby="laserPowerHelp">Bật đèn laser</button>
+</div>
+</div>
+<details class="laser-direct"><summary>Cách điều khiển trực tiếp trên hình</summary>
+<ul>
+<li><b>Nâng hoặc hạ đèn:</b> kéo phần thân hình chữ nhật có chữ <b>LASER</b> lên hoặc xuống.</li>
+<li><b>Xoay đèn:</b> kéo núm tròn có chữ <b>XOAY</b> lên để đèn ngẩng hoặc xuống để đèn chúc xuống.</li>
+<li><b>Bật hoặc tắt đèn:</b> chạm vào nút tròn có dấu <b>⏻</b> ở đầu bên trái của thân đèn.</li>
+</ul>
+<p>Để quay về hướng của tia đặc biệt đang chọn, bấm <b>Căn lại hướng của tia tới</b> rồi bật lại đèn.</p>
+</details>
 </section>
-<p class="foot">EduLab – Bản trình chiếu của giáo viên · KHTN 9 – Bài 8 Thấu kính · Hoạt động độc lập, không ghi dữ liệu học sinh</p>
+<div class="workarea"><div id="projectionArea" class="board"><svg id="raysSvg" viewBox="0 0 1200 620" aria-label="Mô phỏng tia sáng đặc biệt qua thấu kính" role="img"></svg></div><div class="status" id="rayStatus" aria-live="polite"></div></div>
+</section>
+<section class="pane" id="pane-point"><div class="titlerow"><div><h2 class="title">Dựng ảnh của điểm sáng S và của điểm sáng tại tiêu điểm F</h2><p class="lead">Ở đây, d là khoảng cách từ hình chiếu của điểm sáng trên trục chính đến quang tâm O, còn f là độ lớn của tiêu cự.</p></div></div>
+
+<details class="guide">
+<summary>Hướng dẫn dựng ảnh của điểm sáng</summary>
+<ol>
+<li>Chọn <b>Kính hội tụ, d &gt; f</b>. Bấm <b>Bước tiếp theo</b> để hiện từng tia. Sau khi thấy hai tia ló, dự đoán vị trí S′ rồi bấm tiếp đến bước 4 để đối chiếu.</li>
+<li>Thử <b>Kính hội tụ, d &lt; f</b> và <b>Kính phân kì</b>. Ở bước 3, theo dõi hai đường kéo dài nét đứt. Chọn dự đoán về điểm gặp nhau của các đường kéo dài, rồi kiểm tra khi S′ xuất hiện ở bước 4.</li>
+<li>Chọn <b>Kính hội tụ, điểm sáng tại F</b>. Bấm lần lượt các bước, quan sát hai tia tới xiên phát ra từ F và nhận xét hai tia ló có gặp nhau hay không.</li>
+</ol>
+<p>Dùng <b>Bước trước</b> để xem lại một bước, <b>Vẽ lại từ đầu</b> để làm lại, hoặc <b>Hiện toàn bộ hình</b> để đối chiếu sau khi đã dự đoán.</p>
+</details>
+<div class="controls"><button class="btn active" data-pointcase="convReal">Kính hội tụ, d &gt; f</button><button class="btn" data-pointcase="convVirtual">Kính hội tụ, d &lt; f</button><button class="btn" data-pointcase="divVirtual">Kính phân kì</button><button class="btn" data-pointcase="focal">Kính hội tụ, điểm sáng tại F</button></div>
+<div class="controls"><button class="btn" id="pointPrev">← Bước trước</button><button class="btn primary" id="pointNext">Bước tiếp theo →</button><button class="btn secondary" id="pointAll">Hiện toàn bộ hình</button><button class="btn" id="pointReset">Vẽ lại từ đầu</button><span id="pointStepLabel" class="badge">Bước 0/4</span></div>
+<div class="prediction" aria-label="Câu hỏi dự đoán">
+<label id="pointQuestion" for="pointAnswer"></label>
+<div class="prediction-controls">
+<select id="pointAnswer" aria-describedby="pointFeedback"></select>
+<button class="btn secondary" id="pointCheck" type="button">Kiểm tra câu trả lời</button>
+</div>
+<p id="pointFeedback" aria-live="polite"></p>
+</div>
+<div class="workarea"><div class="board"><svg id="pointSvg" viewBox="0 0 1200 620" role="img" aria-label="Hình dựng ảnh của điểm sáng S hoặc điểm sáng tại F"></svg></div><div class="status" id="pointStatus" aria-live="polite"></div></div>
+</section>
+<section class="pane" id="pane-object"><div class="titlerow"><div><h2 class="title">Dựng ảnh A′B′ của vật sáng AB</h2><p class="lead">Vật sáng AB màu xanh, với A nằm trên trục chính. Khi bật kết quả, ảnh A′B′ được biểu diễn bằng mũi tên màu vàng nếu nằm trong khung hình.</p></div></div>
+
+<details class="guide">
+<summary>Hướng dẫn dựng ảnh của vật AB</summary>
+<ol>
+<li>Bấm <b>Khôi phục tình huống ban đầu</b> để chọn kính hội tụ, <i>d</i> = 30 cm và <i>f</i> = 12 cm. Giữ <b>Hiện kí hiệu</b> và để hai ô <b>Hiện các tia dựng ảnh</b>, <b>Hiện ảnh A′B′</b> ở trạng thái bỏ chọn.</li>
+<li>Từ B, tự phác hai tia trên giấy: một tia tới song song với trục chính Δ và một tia tới đi qua quang tâm O. Tích <b>Hiện các tia dựng ảnh</b> để kiểm tra. Xác định B′ bằng giao điểm của hai tia ló hoặc giao điểm của hai đường kéo dài của chúng. Qua B′, kẻ đường thẳng vuông góc với trục chính Δ. Giao điểm với trục chính là A′.</li>
+<li>Tích <b>Hiện ảnh A′B′</b> để kiểm tra ảnh ở phía nào của kính, thật hay ảo, cùng hay ngược chiều và lớn hay nhỏ hơn vật.</li>
+<li>Giữ <i>f</i> = 12 cm, lần lượt bấm <b>d = 2f</b>, dùng <b>Khoảng cách từ vật đến thấu kính (d)</b> để đặt <i>d</i> = 18 cm, rồi thử <b>d = f</b> và <b>d = 8 cm</b>. Thử thêm kính <b>Phân kì</b> với <b>d = 30 cm</b>. Trước mỗi lần thử, bỏ chọn <b>Hiện ảnh A′B′</b> và trả lời câu hỏi dự đoán dành cho trường hợp đang xét.</li>
+</ol>
+<details><summary>Tự kiểm tra sau khi quan sát</summary>
+<p>Thay đổi <b>Tiêu cự của thấu kính (f)</b> rồi bấm lại <b>d = 2f</b>. So sánh kích thước ảnh với kích thước vật trước và sau khi đổi tiêu cự.</p>
+</details>
+</details>
+<div class="controls"><span class="control-label">Thấu kính</span><button class="btn active" data-object-lens="conv">Hội tụ</button><button class="btn" data-object-lens="div">Phân kì</button><span class="control-label">Chọn nhanh khoảng cách d</span><button class="btn" data-preset="30">d = 30 cm</button><button class="btn" data-preset="24">d = 2f</button><button class="btn" data-preset="12">d = f</button><button class="btn" data-preset="8">d = 8 cm</button></div>
+<div class="controls"><div class="sliderline"><label class="control-label" for="objectD">Khoảng cách từ vật đến thấu kính (d)</label><button class="btn" id="dMinus" aria-label="Giảm 1 cm">−</button><input id="objectD" type="range" min="5" max="40" step="1" value="30"><button class="btn" id="dPlus" aria-label="Tăng 1 cm">+</button><span class="measure" id="dVal">30 cm</span></div><div class="sliderline"><label class="control-label" for="objectF">Tiêu cự của thấu kính (f)</label><input id="objectF" type="range" min="8" max="18" step="1" value="12"><span class="measure" id="fVal">12 cm</span></div></div>
+<div class="controls"><label class="screen-control"><input id="showObjectRays" type="checkbox" class="fancy" >Hiện các tia dựng ảnh</label><label class="screen-control"><input id="showObjectLabels" type="checkbox" class="fancy" checked>Hiện kí hiệu</label><label class="screen-control"><input id="showObjectImage" type="checkbox" class="fancy" >Hiện ảnh A′B′</label><button class="btn" id="resetObject">Khôi phục tình huống ban đầu</button></div>
+<div class="prediction" aria-label="Câu hỏi dự đoán">
+<label id="objectQuestion" for="objectAnswer"></label>
+<div class="prediction-controls">
+<select id="objectAnswer" aria-describedby="objectFeedback"></select>
+<button class="btn secondary" id="objectCheck" type="button">Kiểm tra câu trả lời</button>
+</div>
+<p id="objectFeedback" aria-live="polite"></p>
+</div>
+<div class="workarea"><div class="board"><svg id="objectSvg" viewBox="0 0 1200 620" role="img" aria-label="Vật sáng AB và ảnh A phẩy B phẩy qua thấu kính"></svg></div><div class="status" id="objectStatus" aria-live="polite"></div></div>
+<div class="four" id="objectMetrics" hidden></div></section>
+<p class="foot">EduLab · KHTN 9 · Bài 8 Thấu kính</p>
 </main>
 <script>
 'use strict';
@@ -89,18 +169,24 @@ const $=q=>document.querySelector(q), $$=q=>[...document.querySelectorAll(q)];
 const fmt=x=>Number.isFinite(x)?Number(x).toFixed(1).replace(/\.0$/,''):'∞';
 const clamp=(x,a,b)=>Math.max(a,Math.min(b,x));
 const CX=600,CY=315,SCALE=11,XMIN=16,XMAX=1186,YMIN=43,YMAX=584;
-const state={tab:'rays',ray:{lens:'conv',kind:'parallel',sourceY:220,angle:0,phase:0,extension:false},point:{key:'convReal',step:0},object:{lens:'conv',d:30,f:12,showRays:true,showLabels:true,showImage:true},screen:{key:'convReal',distance:30,eye:false},lab:{lens:'conv',d:30,f:12,screen:29,power:true,eye:false,rays:true,overlay:false}};
+const initialObject = {lens:'conv',d:30,f:12,showRays:false,showLabels:true,showImage:false};
+const state = {
+  tab:'rays',
+  ray:{lens:'conv',lensX:CX,kind:'parallel',sourceY:CY-8*SCALE,angle:0,phase:0,extension:false},
+  point:{key:'convReal',step:0},
+  object:{...initialObject}
+};
 function styleActive(selector,value,prop){$$(selector).forEach(b=>{const on=b.dataset[prop]===value;b.classList.toggle('active',on);b.setAttribute('aria-pressed',String(on))})}
 function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 function def(){return `<defs><linearGradient id="dark" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#08192d"/><stop offset="1" stop-color="#14354c"/></linearGradient><linearGradient id="glass" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#5fcde5" stop-opacity=".16"/><stop offset=".5" stop-color="#c7f5ff" stop-opacity=".60"/><stop offset="1" stop-color="#69bbeb" stop-opacity=".19"/></linearGradient><filter id="glow"><feGaussianBlur stdDeviation="4"/></filter><marker id="redArrow" markerWidth="9" markerHeight="9" refX="7.8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 4.5L0 9Z" fill="#ff7783"/></marker><marker id="blueArrow" markerWidth="9" markerHeight="9" refX="7.8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 4.5L0 9Z" fill="#9fcdf1"/></marker><clipPath id="viewport"><rect x="12" y="12" width="1176" height="592" rx="4"/></clipPath></defs>`}
 function bg(){let z=def()+`<rect width="1200" height="620" fill="url(#dark)"/>`;
 for(let x=100;x<1200;x+=100)z+=`<line x1="${x}" y1="40" x2="${x}" y2="585" stroke="#67889b" stroke-width=".5" opacity=".11"/>`;
 for(let y=65;y<590;y+=55)z+=`<line x1="13" y1="${y}" x2="1187" y2="${y}" stroke="#668c9c" stroke-width=".5" opacity=".08"/>`;
-z+=`<line x1="16" y1="${CY}" x2="1184" y2="${CY}" stroke="#8bc3d0" stroke-width="1.4" stroke-dasharray="8 6" opacity=".73"/>`;
+z+=`<line x1="16" y1="${CY}" x2="1184" y2="${CY}" stroke="#8bc3d0" stroke-width="1.4" stroke-dasharray="8 6" opacity=".73"/>`+label(1178,CY-12,'Δ','#a6d3df','end');
 return z}
 function label(x,y,t,color='#d9ecfb',anchor='start',size=19,weight=700){return `<text x="${fmt(x)}" y="${fmt(y)}" text-anchor="${anchor}" fill="${color}" stroke="#082136" stroke-width="4.2" paint-order="stroke fill" font-size="${size}" font-weight="${weight}">${esc(t)}</text>`}
 function dot(x,y,color='#f5c36b',r=4){return `<circle cx="${fmt(x)}" cy="${fmt(y)}" r="${r}" fill="${color}" stroke="#071b2c" stroke-width="1"/>`}
-function lens(lensType,f=12,annotations=true,collision=false){const x=CX,y=CY,top=123,bot=508;let edge=lensType==='conv'?3:16,mid=lensType==='conv'?clamp(14+1.8*(12/f-1),10,19):4;
+function lens(lensType,f=12,annotations=true,collision=false,x=CX){const y=CY,top=123,bot=508;let edge=lensType==='conv'?3:16,mid=lensType==='conv'?clamp(14+1.8*(12/f-1),10,19):4;
 let z=`<path d="M${x-edge} ${top} Q${x-mid} ${y} ${x-edge} ${bot} L${x+edge} ${bot} Q${x+mid} ${y} ${x+edge} ${top}Z" fill="url(#glass)" stroke="#91def0" stroke-width="2.4"/>`;
 z+=dot(x,y,'#fff',5)+label(x+13,y+30,'O','#f8ffff','start',19,800);
 if(annotations){z+=dot(x-f*SCALE,y,'#ffc472',4.3)+dot(x+f*SCALE,y,'#ffc472',4.3);
@@ -119,7 +205,7 @@ line+=label(x-13,yTip+dir*23,labelTip,color,'end',19,800)+label(x-11,baseY+28,la
 function px(x){return CX+x*SCALE}
 function imageProps(lensType,d,f){const F=lensType==='conv'?f:-f;if(Math.abs(d-F)<1e-7)return {atInfinity:true};const di=F*d/(d-F),m=-di/d;return {di,m,real:di>0,virtual:di<0,atInfinity:false}}
 function beamPair(d,f,lensType,h=66){const xo=px(-d),sy=CY-h,hit={x:CX,y:sy},src={x:xo,y:sy},mCenter=(CY-sy)/(CX-xo),outM=(CY-sy)/(SCALE*(lensType==='conv'?f:-f));return {xo,sy,src,hit,origin:{x:CX,y:CY},mCenter,outM}}
-function imageScene({lensType,d,f,h=66,point=false,step=4,rays=true,labels=true,screenAt=null,showScreen=false,eye=false}){
+function imageScene({lensType,d,f,h=66,point=false,step=4,rays=true,labels=true}){
  const q=imageProps(lensType,d,f),g=beamPair(d,f,lensType,h),source=g.src,hit=g.hit;
  let z=bg()+lens(lensType,f,labels,Math.abs(d-f)<1.8);
  const imgX=q.atInfinity?Infinity:px(q.di), imgY=q.atInfinity?Infinity:CY-q.m*h;
@@ -133,25 +219,139 @@ function imageScene({lensType,d,f,h=66,point=false,step=4,rays=true,labels=true,
  if(!q.atInfinity&&step>=4&&inBounds){if(point){z+=dot(imgX,imgY,'#ffe19a',7)+label(imgX+11,imgY-12,'S′','#ffe19a','start',23)}else z+=arrowVertical(imgX,imgY,CY,'#ffd080','B′','A′',q.virtual)}
  if(q.atInfinity&&step>=3)z+=label(1015,112,'TIA LÓ SONG SONG','#ffd385','end',19);
  else if(step>=4&&!inBounds)z+=label(1050,112,'ẢNH NẰM NGOÀI KHUNG QUAN SÁT','#ffd385','end',18);
- if(showScreen&&!eye){const sX=px(screenAt),inRange=sX>=12&&sX<=1190;
- if(inRange){z+=`<rect x="${fmt(sX-6)}" y="96" width="12" height="434" rx="4" fill="#d4e3ef" fill-opacity=".21" stroke="#deedf2" stroke-width="1.8"/>`;
- const offset=Math.abs(q.di-screenAt);if(q.real&&offset<.65){let tY=CY-q.m*h;z+=`<line x1="${fmt(sX)}" x2="${fmt(sX)}" y1="${fmt(CY)}" y2="${fmt(clamp(tY,100,526))}" stroke="#fff2ac" stroke-width="8"/>`;
- z+=label(sX+16,140,'ẢNH RÕ','#fff3ad','start',18);
- }else if(!eye){let y1=hit.y+g.outM*(sX-CX),y2=CY+g.mCenter*(sX-CX),r=clamp(Math.abs(y2-y1)/2,8,80);
- z+=`<ellipse cx="${fmt(sX)}" cy="${fmt(clamp((y1+y2)/2,110,516))}" rx="9" ry="${fmt(r)}" fill="#ffd7a1" opacity=".44" filter="url(#glow)"/>`;
- z+=label(sX+15,140,q.real?'MÀN CHƯA ĐÚNG VỊ TRÍ':'KHÔNG HỨNG ĐƯỢC ẢNH ẢO','#ffc0a4','start',15);
- }
- } }
- if(eye&&q.virtual&&inBounds)z+=label(1112,75,'CHẾ ĐỘ QUAN SÁT QUA THẤU KÍNH','#d7f2ff','end',17);
- return {markup:z,props:q,imgX,imgY,inBounds,g};
+ return {markup:z,props:q,inBounds};
 }
 function setStatus(el,strong,body){$(el).innerHTML=`<strong>${strong}</strong><span>${body}</span>`}
-function rayFromAngle(){let s=state.ray,rad=s.angle*Math.PI/180,src={x:105+78*Math.cos(rad),y:s.sourceY+78*Math.sin(rad)},m=Math.tan(rad),yHit=src.y+(CX-src.x)*m,mOut=m-(yHit-CY)/(s.lens==='conv'?12*SCALE:-12*SCALE);return {src,hit:{x:CX,y:yHit},m,mOut}}
-function alignRay(kind=state.ray.kind){const s=state.ray;s.kind=kind;s.angle=kind==='parallel'?0:Math.atan2(CY-s.sourceY,CX-105)*180/Math.PI;s.phase=0;drawRays()}
-function drawRays(){const s=state.ray;styleActive('[data-ray-lens]',s.lens,'rayLens');styleActive('[data-kind]',s.kind,'kind');const R=rayFromAngle(),aligned=s.kind==='parallel'?Math.abs(R.m)<.002:Math.abs(R.hit.y-CY)<1.3;
-let z=bg()+lens(s.lens,12,true);z+=`<line x1="50" y1="538" x2="1150" y2="538" stroke="#8099ad" stroke-opacity=".34" stroke-width="9"/><line x1="145" y1="${fmt(s.sourceY+28)}" x2="145" y2="533" stroke="#6e8ba1" stroke-width="7"/>`;
-if(s.phase>=1){z+=seg(R.src,R.hit)}if(s.phase>=2){z+=seg(R.hit,endpoint(R.hit,R.mOut))}
-if(s.lens==='div'&&s.extension&&s.phase===2&&aligned&&s.kind==='parallel'){z+=dash(R.hit,{x:CX-12*SCALE,y:CY})}
+const QUESTIONS = {
+  rayConv: {
+    prompt:'Điền phần còn thiếu. Khi tia tới song song với trục chính Δ chiếu vào thấu kính hội tụ, tia ló …',
+    choices:['đi qua tiêu điểm F′.', 'đi qua quang tâm O.', 'tiếp tục song song với trục chính Δ.'],
+    answer:0, explanation:'Tia ló đi qua tiêu điểm F′ ở phía bên kia thấu kính.'
+  },
+  rayDiv: {
+    prompt:'Với thấu kính phân kì, đường kéo dài của tia ló đi qua đâu nếu tia tới song song với trục chính Δ?',
+    choices:['Qua tiêu điểm F′ ở phía bên kia thấu kính.', 'Qua tiêu điểm F ở phía nguồn sáng.', 'Qua quang tâm O.'],
+    answer:1, explanation:'Kéo dài tia ló ngược về phía nguồn sáng. Nét đứt đi qua tiêu điểm F.'
+  },
+  rayCenter: {
+    prompt:'Điền phần còn thiếu. Khi tia tới đi qua quang tâm O, tia ló …',
+    choices:['luôn song song với trục chính Δ.', 'luôn đi qua tiêu điểm F′.', 'tiếp tục truyền thẳng theo hướng của tia tới.'],
+    answer:2, explanation:'Trong mô hình thấu kính mỏng, tia đi qua quang tâm O truyền thẳng với cả hai loại thấu kính.'
+  },
+  convReal: {
+    prompt:'Khi S nằm ngoài khoảng tiêu cự của thấu kính hội tụ, em xác định S′ ở đâu?',
+    choices:['Tại giao điểm của hai tia ló.', 'Tại giao điểm của hai đường kéo dài về phía vật.', 'Tại tiêu điểm F′ trong mọi trường hợp.'],
+    answer:0, explanation:'Hai tia ló gặp nhau ở phía bên kia thấu kính. Giao điểm của chúng là ảnh thật S′.'
+  },
+  convVirtual: {
+    prompt:'Khi S nằm trong khoảng tiêu cự của thấu kính hội tụ, em xác định S′ bằng cách nào?',
+    choices:['Tìm giao điểm của hai tia ló ở phía bên kia thấu kính.', 'Kéo dài hai tia ló về phía vật và tìm giao điểm.', 'Chọn ngay quang tâm O làm ảnh S′.'],
+    answer:1, explanation:'Hai tia ló phân kì. Các đường kéo dài về phía vật gặp nhau tại ảnh ảo S′.'
+  },
+  divVirtual: {
+    prompt:'Với thấu kính phân kì, ảnh S′ của điểm sáng S nằm ở phía nào và được xác định bằng giao điểm nào?',
+    choices:['Khác phía với S, tại giao điểm của hai tia ló.', 'Cùng phía với S, tại giao điểm của hai tia tới.', 'Cùng phía với S, tại giao điểm của hai đường kéo dài của tia ló.'],
+    answer:2, explanation:'Ảnh ảo S′ nằm cùng phía với S. Hai nét đứt gặp nhau ở vị trí của ảnh.'
+  },
+  focal: {
+    prompt:'Khi điểm sáng nằm đúng tại tiêu điểm F của thấu kính hội tụ, hai tia ló có đặc điểm gì?',
+    choices:['Gặp nhau tại F′.', 'Song song với trục chính Δ và không gặp nhau tại vị trí hữu hạn.', 'Đường kéo dài của chúng gặp nhau tại F.'],
+    answer:1, explanation:'Hai tia ló song song với trục chính Δ, nên ảnh của điểm F ở vô cực.'
+  },
+  objDiv: {
+    prompt:'Vật sáng AB qua thấu kính phân kì cho ảnh có đặc điểm gì?',
+    choices:['Ảnh thật, ngược chiều và nhỏ hơn vật.', 'Ảnh ảo, cùng chiều và lớn hơn vật.', 'Ảnh ảo, cùng chiều và nhỏ hơn vật.'],
+    answer:2, explanation:'Ảnh A′B′ là ảnh ảo, cùng chiều, nhỏ hơn vật và nằm cùng phía với vật.'
+  },
+  objNear: {
+    prompt:'Khi d nhỏ hơn f, vật AB qua thấu kính hội tụ cho ảnh có đặc điểm gì?',
+    choices:['Ảnh ảo, cùng chiều và lớn hơn vật.', 'Ảnh thật, ngược chiều và lớn hơn vật.', 'Ảnh ảo, cùng chiều và nhỏ hơn vật.'],
+    answer:0, explanation:'Đường kéo dài của hai tia ló gặp nhau tại B′. Ảnh A′B′ cùng chiều và lớn hơn vật.'
+  },
+  objFocal: {
+    prompt:'Khi d bằng f với thấu kính hội tụ, điều gì xảy ra với các tia ló xuất phát từ B?',
+    choices:['Chúng gặp nhau tại B′ ngay sau thấu kính.', 'Chúng song song với nhau và không tạo ảnh tại vị trí hữu hạn.', 'Chúng đều song song với trục chính Δ.'],
+    answer:1, explanation:'Vì B nằm ngoài trục chính, hai tia ló song song với nhau theo một hướng xiên. Chúng không gặp nhau tại vị trí hữu hạn.'
+  },
+  objRealNear: {
+    prompt:'Với thấu kính hội tụ, khi d lớn hơn f và nhỏ hơn 2f, ảnh thật A′B′ lớn hay nhỏ hơn vật?',
+    choices:['Nhỏ hơn vật.', 'Bằng vật.', 'Lớn hơn vật.'],
+    answer:2, explanation:'Ảnh thật nằm ở phía bên kia thấu kính, cách thấu kính hơn 2f, ngược chiều và lớn hơn vật.'
+  },
+  objDouble: {
+    prompt:'Với thấu kính hội tụ, khi d bằng 2f, ảnh A′B′ có chiều và kích thước thế nào?',
+    choices:['Ngược chiều và bằng vật.', 'Cùng chiều và bằng vật.', 'Ngược chiều và nhỏ hơn vật.'],
+    answer:0, explanation:'Ảnh thật nằm cách thấu kính 2f ở phía bên kia, ngược chiều và có kích thước bằng vật.'
+  },
+  objFar: {
+    prompt:'Với thấu kính hội tụ, khi d lớn hơn 2f, ảnh thật A′B′ lớn hay nhỏ hơn vật?',
+    choices:['Lớn hơn vật.', 'Nhỏ hơn vật.', 'Bằng vật.'],
+    answer:1, explanation:'Ảnh thật nằm giữa F′ và vị trí cách thấu kính 2f, ngược chiều và nhỏ hơn vật.'
+  }
+};
+const activeQuestion = {};
+function showQuestion(topic,key){
+  if(activeQuestion[topic]===key) return;
+  activeQuestion[topic]=key;
+  const question=QUESTIONS[key];
+  const select=$('#'+topic+'Answer');
+  $('#'+topic+'Question').textContent=question.prompt;
+  select.innerHTML='<option value="">Chọn một phương án</option>'+question.choices
+    .map((choice,index)=>`<option value="${index}">${esc(choice)}</option>`).join('');
+  select.value='';
+  $('#'+topic+'Feedback').textContent='';
+}
+for(const topic of ['ray','point','object']){
+  const select=$('#'+topic+'Answer');
+  const feedback=$('#'+topic+'Feedback');
+  select.onchange=()=>{feedback.textContent=''};
+  $('#'+topic+'Check').onclick=()=>{
+    const question=QUESTIONS[activeQuestion[topic]];
+    if(select.value==='') feedback.textContent='Em hãy chọn một phương án trước khi kiểm tra.';
+    else if(Number(select.value)===question.answer) feedback.textContent='Chính xác! '+question.explanation;
+    else feedback.textContent='Phương án này chưa đúng. Em hãy quan sát lại hình rồi chọn lại.';
+  };
+}
+function objectQuestion({lens,d,f}){
+  if(lens==='div') return 'objDiv';
+  if(d<f) return 'objNear';
+  if(d===f) return 'objFocal';
+  if(d<2*f) return 'objRealNear';
+  if(d===2*f) return 'objDouble';
+  return 'objFar';
+}
+function rayFromAngle(){
+  const s=state.ray, rad=s.angle*Math.PI/180;
+  const src={x:105+78*Math.cos(rad),y:s.sourceY+78*Math.sin(rad)};
+  const m=Math.tan(rad), yHit=src.y+(s.lensX-src.x)*m;
+  const mOut=m-(yHit-CY)/(s.lens==='conv'?12*SCALE:-12*SCALE);
+  return {src,hit:{x:s.lensX,y:yHit},m,mOut,reachesLens:yHit>=123&&yHit<=508};
+}
+function centerRayAngle(){
+  return Math.atan2(CY-state.ray.sourceY,state.ray.lensX-105)*180/Math.PI;
+}
+function describeOffset(value,positive,negative,zero){
+  return value===0?zero:`${Math.abs(value)} cm ${value>0?positive:negative}`;
+}
+function alignRay(kind=state.ray.kind){const s=state.ray;s.kind=kind;s.angle=kind==='parallel'?0:centerRayAngle();s.phase=0;drawRays()}
+function drawRays(){const s=state.ray;styleActive('[data-ray-lens]',s.lens,'rayLens');styleActive('[data-kind]',s.kind,'kind');const R=rayFromAngle(),aligned=s.kind==='parallel'?Math.abs(R.m)<1e-8:Math.abs(R.hit.y-CY)<1e-6;
+const height=Math.round((CY-s.sourceY)/SCALE), offset=(s.lensX-CX)/SCALE;
+const heightText=describeOffset(height,'phía trên trục chính','phía dưới trục chính','0 cm (trùng trục chính)');
+const positionText=describeOffset(offset,'sang phải','sang trái','Ở giữa');
+$('#laserHeight').value=height;$('#laserHeightValue').textContent=heightText;
+const angle=Math.round(s.angle*10)/10;
+const angleText=angle===0?'0° (chiếu ngang)':Math.abs(angle).toLocaleString('vi-VN')+'° '+(angle<0?'chếch lên':'chếch xuống');
+$('#laserAngle').value=Math.round(angle*2)/2;
+$('#laserAngleValue').textContent=angleText;
+$('#laserAngle').setAttribute('aria-valuetext',angleText);
+$('#laserPower').textContent=s.phase?'Tắt đèn laser':'Bật đèn laser';
+$('#rayLensPosition').value=offset;$('#rayLensPositionValue').textContent=positionText;
+$('#laserHeight').setAttribute('aria-valuetext',heightText);
+$('#rayLensPosition').setAttribute('aria-valuetext',positionText);
+let z=bg()+lens(s.lens,12,true,false,s.lensX);z+=`<line x1="50" y1="538" x2="1150" y2="538" stroke="#8099ad" stroke-opacity=".34" stroke-width="9"/><line x1="145" y1="${fmt(s.sourceY+28)}" x2="145" y2="533" stroke="#6e8ba1" stroke-width="7"/>`;
+if(s.phase>=1){z+=seg(R.src,R.reachesLens?R.hit:endpoint(R.src,R.m))}
+if(s.phase>=2&&R.reachesLens){z+=seg(R.hit,endpoint(R.hit,R.mOut))}
+if(s.lens==='div'&&s.extension&&s.phase===2&&aligned&&s.kind==='parallel'&&s.sourceY!==CY){z+=dash(R.hit,{x:s.lensX-12*SCALE,y:CY})}
 let a=s.angle;z+=`<g transform="rotate(${fmt(a)} 105 ${fmt(s.sourceY)})">`;
 z+=`<g class="laser-part" data-laser="move"><rect x="55" y="${fmt(s.sourceY-26)}" width="114" height="52" rx="14" fill="#30475b" stroke="#b8d3e3" stroke-width="2.6"/><rect x="163" y="${fmt(s.sourceY-13)}" width="20" height="26" rx="5" fill="#243442" stroke="#d4dce6" stroke-width="2"/><circle cx="183" cy="${fmt(s.sourceY)}" r="5" fill="${s.phase?'#ff5361':'#718897'}"/><text x="112" y="${fmt(s.sourceY+18)}" text-anchor="middle" fill="#e8f5ff" font-size="16" font-weight="bold" pointer-events="none">LASER</text></g>`;
 z+=`<g data-laser="angle" class="laser-part"><circle cx="112" cy="${fmt(s.sourceY-7)}" r="24" fill="#153243" stroke="#9be0e0" stroke-width="3.8"/><path d="M112 ${fmt(s.sourceY-7)} l11 -8" stroke="#ccfbfb" stroke-width="4" stroke-linecap="round"/><text x="112" y="${fmt(s.sourceY-41)}" text-anchor="middle" fill="#c9ebf8" font-size="14" font-weight="bold">XOAY</text></g>`;
@@ -161,163 +361,147 @@ z+=label(1110,586,aligned?'HƯỚNG TIA ĐÃ CĂN ĐÚNG':'ĐANG QUAN SÁT HƯ�
 $('#raysSvg').innerHTML=z;
 $('#raysSvg').style.cursor='crosshair';
 $('#showExtension').disabled=!(s.lens==='div'&&s.kind==='parallel');$('#showExtension').checked=s.extension;
-const t=s.phase===0?'Nguồn đang tắt':s.phase===1?'Đang hiện tia tới':'Đang hiện tia tới và tia ló';
-setStatus('#rayStatus',t, aligned?(s.kind==='center'?'Tia qua quang tâm O truyền thẳng.':s.lens==='conv'?'Tia tới song song trục chính cho tia ló đi qua F′ bên phải.':'Đường kéo dài của tia ló đi qua F bên trái; hãy bật đường kéo dài để quan sát.'):'Có thể điều chỉnh núm laser để tìm hiểu hướng tới bất kì; nút “Căn tia đúng” đưa nguồn về trường hợp đặc biệt.');
+let heading='Nguồn sáng đang tắt';
+let observation='Bấm “Chỉ hiện tia tới” để xem hướng chiếu và dự đoán đường đi của tia ló.';
+if(s.phase){
+  heading=s.phase===1?'Quan sát tia tới':'Quan sát tia tới và tia ló';
+  if(!R.reachesLens){
+    heading='Tia sáng đi ngoài mép thấu kính';
+    observation='Tia sáng tiếp tục truyền thẳng vì nó không gặp thấu kính. Bấm “Căn lại hướng của tia tới” rồi bật lại tia để xem trường hợp đặc biệt.';
+  }else if(s.phase===1){
+    observation='Hãy chọn phương án dự đoán, sau đó bấm “Hiện tia tới và tia ló” để đối chiếu với hình.';
+  }else if(!aligned){
+    observation='Hình đang biểu diễn đường truyền của tia tới theo hướng do em điều chỉnh. Để quan sát tia đặc biệt, hãy bấm “Căn lại hướng của tia tới” rồi bật lại tia.';
+  }else if(s.kind==='center'){
+    heading='Nhận xét';
+    observation='Tia tới đi qua quang tâm O truyền thẳng qua thấu kính. Tia ló tiếp tục theo đúng hướng của tia tới.';
+  }else if(s.sourceY===CY){
+    observation='Tia tới đang trùng với trục chính. Hãy nâng hoặc hạ đèn laser để quan sát tia tới song song với trục chính ở một độ cao khác.';
+  }else{
+    heading='Nhận xét';
+    observation=s.lens==='conv'
+      ?'Khi tia tới song song với trục chính Δ chiếu vào thấu kính hội tụ, tia ló đi qua tiêu điểm F′ ở phía bên kia thấu kính.'
+      :'Khi tia tới song song với trục chính Δ chiếu vào thấu kính phân kì, đường kéo dài của tia ló đi qua tiêu điểm F ở phía nguồn sáng.';
+    if(s.lens==='div'&&!s.extension) observation+=' Tích “Hiện đường kéo dài của tia ló” để quan sát nét đứt.';
+  }
+}
+setStatus('#rayStatus',heading,observation);
+showQuestion('ray',s.kind==='center'?'rayCenter':s.lens==='conv'?'rayConv':'rayDiv');
 }
 function powerRay(next){state.ray.phase=next===undefined?(state.ray.phase?0:2):next;drawRays()}
-$$('[data-tab]').forEach(b=>b.onclick=()=>{state.tab=b.dataset.tab;$$('.pane').forEach(p=>p.classList.toggle('active',p.id==='pane-'+state.tab));$$('[data-tab]').forEach(k=>k.classList.toggle('active',k===b));if(state.tab==='rays')drawRays();if(state.tab==='point')drawPoint();if(state.tab==='object')drawObject();if(state.tab==='screen')drawScreen();if(state.tab==='lab')drawLab();window.scrollTo({top:0,behavior:'smooth'})});
+$$('[data-tab]').forEach(b=>b.onclick=()=>{state.tab=b.dataset.tab;$$('.pane').forEach(p=>p.classList.toggle('active',p.id==='pane-'+state.tab));styleActive('[data-tab]',state.tab,'tab');if(state.tab==='rays')drawRays();if(state.tab==='point')drawPoint();if(state.tab==='object')drawObject();window.scrollTo({top:0,behavior:'smooth'})});
 $$('[data-ray-lens]').forEach(b=>b.onclick=()=>{state.ray.lens=b.dataset.rayLens;state.ray.extension=false;state.ray.phase=0;alignRay()});
 $$('[data-kind]').forEach(b=>b.onclick=()=>alignRay(b.dataset.kind));
 $('#alignRay').onclick=()=>alignRay();$('#incidentOnly').onclick=()=>powerRay(1);$('#bothRays').onclick=()=>powerRay(2);$('#showExtension').onchange=e=>{state.ray.extension=e.target.checked;drawRays()};
+$('#laserPower').onclick=()=>powerRay();
+$('#laserAngle').oninput=e=>{
+  state.ray.angle=Number(e.target.value);
+  drawRays();
+};
+$('#laserHeight').oninput=e=>{
+  state.ray.sourceY=CY-Number(e.target.value)*SCALE;
+  if(state.ray.kind==='center') state.ray.angle=centerRayAngle();
+  drawRays();
+};
+$('#rayLensPosition').oninput=e=>{
+  state.ray.lensX=CX+Number(e.target.value)*SCALE;
+  if(state.ray.kind==='center') state.ray.angle=centerRayAngle();
+  drawRays();
+};
 const rayDrag={id:null,type:null,lastY:0,lastAngle:0};
 function svgXY(ev,svg){let pt=svg.createSVGPoint();pt.x=ev.clientX;pt.y=ev.clientY;return pt.matrixTransform(svg.getScreenCTM().inverse())}
 $('#raysSvg').addEventListener('pointerdown',e=>{const handle=e.target.closest('[data-laser]');if(!handle)return;e.preventDefault();const typ=handle.dataset.laser;if(typ==='power'){powerRay();return;}let pt=svgXY(e,$('#raysSvg'));rayDrag.id=e.pointerId;rayDrag.type=typ;rayDrag.lastY=pt.y;rayDrag.lastAngle=state.ray.angle;$('#raysSvg').setPointerCapture(e.pointerId);$('#raysSvg').classList.add('drag-mode')});
-$('#raysSvg').addEventListener('pointermove',e=>{if(e.pointerId!==rayDrag.id)return;let p=svgXY(e,$('#raysSvg'));if(rayDrag.type==='move'){state.ray.sourceY=clamp(p.y,145,470);if(state.ray.kind==='center')state.ray.angle=Math.atan2(CY-state.ray.sourceY,CX-145)*180/Math.PI}else if(rayDrag.type==='angle'){state.ray.angle=clamp(rayDrag.lastAngle+(p.y-rayDrag.lastY)*.23,-28,28)}drawRays()});
+$('#raysSvg').addEventListener('pointermove',e=>{if(e.pointerId!==rayDrag.id)return;let p=svgXY(e,$('#raysSvg'));if(rayDrag.type==='move'){state.ray.sourceY=clamp(CY+Math.round((p.y-CY)/SCALE)*SCALE,CY-15*SCALE,CY+14*SCALE);if(state.ray.kind==='center')state.ray.angle=centerRayAngle()}else if(rayDrag.type==='angle'){state.ray.angle=clamp(rayDrag.lastAngle+(p.y-rayDrag.lastY)*.23,-28,28)}drawRays()});
 function endDrag(e){if(e.pointerId!==rayDrag.id)return;rayDrag.id=null;rayDrag.type=null;$('#raysSvg').classList.remove('drag-mode')}
 $('#raysSvg').addEventListener('pointerup',endDrag);$('#raysSvg').addEventListener('pointercancel',endDrag);$('#raysSvg').addEventListener('lostpointercapture',()=>{rayDrag.id=null;rayDrag.type=null;$('#raysSvg').classList.remove('drag-mode')});
-const POINT_CASES={convReal:{lens:'conv',d:30,f:12},convVirtual:{lens:'conv',d:8,f:12},divVirtual:{lens:'div',d:20,f:12},focal:{lens:'conv',d:12,f:12}};
-const POINT_TEXT=['Đặt điểm sáng S ngoài trục chính và xác định F, F′.','Dựng tia tới song song với trục chính và tia ló tương ứng.','Dựng tia sáng qua quang tâm O, truyền thẳng.','Nếu tạo ảnh ảo, kéo dài các tia ló về phía vật (nét đứt).','Xác định giao điểm S′ hoặc kết luận không có ảnh hữu hạn.'];
-function drawPoint(){const st=state.point,cas=POINT_CASES[st.key],p=imageScene({lensType:cas.lens,d:cas.d,f:cas.f,h:80,point:true,step:st.step,rays:true,labels:true});
-$('#pointSvg').innerHTML=p.markup;
-$('#pointStepLabel').textContent=`Bước ${st.step}/4`;
-$('#pointPrev').disabled=st.step===0;$('#pointNext').disabled=st.step===4;
-styleActive('[data-pointcase]',st.key,'pointcase');
-let txt=POINT_TEXT[st.step];if(st.step===4)txt=p.props.atInfinity?'Các tia ló song song, ảnh ở vô cực, không xác định S′ tại vị trí hữu hạn.':p.props.real?'S′ là giao điểm các tia ló thật.':'S′ là giao điểm các đường kéo dài về phía vật.';
-setStatus('#pointStatus',`Bước ${st.step}/4`,txt)}
+const POINT_CASES={convReal:{lens:'conv',d:30,f:12},convVirtual:{lens:'conv',d:8,f:12},divVirtual:{lens:'div',d:20,f:12}};
+const POINT_TEXT=[
+  'Quan sát điểm sáng S, trục chính Δ, quang tâm O và hai tiêu điểm F, F′.',
+  'Tia màu đỏ xuất phát từ S và tới thấu kính theo phương song song với trục chính Δ.',
+  'Tia màu cam đi qua quang tâm O và truyền thẳng qua thấu kính.'
+];
+const FOCAL_TEXT=[
+  'Điểm sáng trùng tiêu điểm F, ở bên trái kính hội tụ. Hãy dự đoán đường đi của các tia ló.',
+  'Vẽ tia từ F tới phần trên của kính. Tia ló song song với trục chính.',
+  'Vẽ thêm một tia từ F tới phần dưới của kính. Tia ló thứ hai cũng song song với trục chính.',
+  'Hai tia ló truyền theo hai đường song song với nhau, nên không có giao điểm hữu hạn.',
+  'Ảnh của điểm sáng tại F ở vô cực, không xác định được điểm ảnh hữu hạn trên hình.'
+];
+function focalDrawing(step){
+  const source={x:px(-12),y:CY};
+  const upper={x:CX,y:CY-78}, lower={x:CX,y:CY+78};
+  let drawing=bg()+lens('conv')+dot(source.x,source.y,'#6be0b3',6);
+  if(step>=1) drawing+=seg(source,upper)+seg(upper,endpoint(upper,0));
+  if(step>=2) drawing+=seg(source,lower,'#f9ab71')+seg(lower,endpoint(lower,0),'#f9ab71');
+  if(step>=3) drawing+=label(1130,95,'HAI TIA LÓ SONG SONG VỚI Δ','#ffd385','end');
+  return drawing;
+}
+function drawPoint(){
+  const {key,step}=state.point;
+  let instruction;
+  if(key==='focal'){
+    $('#pointSvg').innerHTML=focalDrawing(step);
+    instruction=FOCAL_TEXT[step];
+  }else{
+    const {lens: lensType,d,f}=POINT_CASES[key];
+    const scene=imageScene({lensType,d,f,h:80,point:true,step});
+    $('#pointSvg').innerHTML=scene.markup;
+    instruction=POINT_TEXT[step];
+    if(step===1) instruction+=lensType==='conv'
+      ?' Tia ló đi qua tiêu điểm F′ ở phía bên kia thấu kính.'
+      :' Đường kéo dài của tia ló đi qua tiêu điểm F ở phía điểm sáng.';
+    if(step===3) instruction=scene.props.real
+      ?'Hai tia ló gặp nhau ở phía bên kia thấu kính. Hãy dự đoán giao điểm trước khi hiện kí hiệu S′.'
+      :'Hai tia ló phân kì. Hai đường nét đứt kéo dài ngược về phía điểm sáng cắt nhau tại vị trí của ảnh ảo.';
+    if(step===4) instruction=scene.props.real
+      ?'Ảnh thật S′ nằm tại giao điểm của hai tia ló, ở phía bên kia thấu kính.'
+      :'Ảnh ảo S′ nằm cùng phía với S và được xác định bởi giao điểm của hai đường kéo dài của tia ló.';
+  }
+  $('#pointStepLabel').textContent=`Bước ${step}/4`;
+  $('#pointPrev').disabled=step===0;
+  $('#pointNext').disabled=step===4;
+  styleActive('[data-pointcase]',key,'pointcase');
+  setStatus('#pointStatus',`Bước ${step}/4`,instruction);
+  showQuestion('point',key);
+}
 $$('[data-pointcase]').forEach(b=>b.onclick=()=>{state.point.key=b.dataset.pointcase;state.point.step=0;drawPoint()});
 $('#pointPrev').onclick=()=>{state.point.step=Math.max(0,state.point.step-1);drawPoint()};$('#pointNext').onclick=()=>{state.point.step=Math.min(4,state.point.step+1);drawPoint()};$('#pointAll').onclick=()=>{state.point.step=4;drawPoint()};$('#pointReset').onclick=()=>{state.point.step=0;drawPoint()};
-function drawObject(){const s=state.object,p=imageScene({lensType:s.lens,d:s.d,f:s.f,h:64,rays:s.showRays,step:s.showImage?4:3,labels:s.showLabels});$('#objectSvg').innerHTML=p.markup;styleActive('[data-object-lens]',s.lens,'objectLens');$('#dVal').textContent=s.d+' cm';$('#fVal').textContent=s.f+' cm';$('#objectD').value=s.d;$('#objectF').value=s.f;$('#showObjectRays').checked=s.showRays;$('#showObjectLabels').checked=s.showLabels;$('#showObjectImage').checked=s.showImage;
-let note=p.props.atInfinity?'Vật đặt tại tiêu điểm: các tia ló song song, không tạo ảnh tại vị trí hữu hạn.':p.props.real?'Ảnh thật, ngược chiều vật, có thể hứng rõ trên màn ở vị trí thích hợp.':'Ảnh ảo, cùng chiều vật, không hứng được trên màn.';let size=p.props.atInfinity?'Không xác định':Math.abs(p.props.m-1)<.02?'Bằng vật':Math.abs(p.props.m)>1?'Lớn hơn vật':'Nhỏ hơn vật';let stats=[['Loại ảnh',p.props.atInfinity?'Ở vô cực':p.props.real?'Ảnh thật':'Ảnh ảo'],['Chiều ảnh',p.props.atInfinity?'—':p.props.real?'Ngược chiều':'Cùng chiều'],['Kích thước',size],['Khoảng cách ảnh',p.props.atInfinity?'∞':fmt(Math.abs(p.props.di))+' cm']];$('#objectMetrics').innerHTML=stats.map(([k,v])=>`<div class="metric"><b>${k}</b><strong>${v}</strong></div>`).join('');
-setStatus('#objectStatus',`d = ${s.d} cm · f = ${s.f} cm`,note);}
+function drawObject(){const s=state.object,p=imageScene({lensType:s.lens,d:s.d,f:s.f,h:64,rays:s.showRays,step:s.showImage?4:s.showRays?3:0,labels:s.showLabels});$('#objectSvg').innerHTML=p.markup;styleActive('[data-object-lens]',s.lens,'objectLens');$('#dVal').textContent=s.d+' cm';$('#fVal').textContent=s.f+' cm';$('#objectD').value=s.d;$('#objectF').value=s.f;$('#showObjectRays').checked=s.showRays;$('#showObjectLabels').checked=s.showLabels;$('#showObjectImage').checked=s.showImage;
+const size=p.props.atInfinity?'Không xác định':Math.abs(Math.abs(p.props.m)-1)<1e-8?'Bằng vật':Math.abs(p.props.m)>1?'Lớn hơn vật':'Nhỏ hơn vật';
+const stats=[
+  ['Loại ảnh',p.props.atInfinity?'Ở vô cực':p.props.real?'Ảnh thật':'Ảnh ảo'],
+  ['Chiều ảnh',p.props.atInfinity?'—':p.props.real?'Ngược chiều':'Cùng chiều'],
+  ['Kích thước',size],
+  ['Khoảng cách ảnh',p.props.atInfinity?'∞':fmt(Math.abs(p.props.di))+' cm']
+];
+$('#objectMetrics').innerHTML=stats.map(([k,v])=>`<div class="metric"><b>${k}</b><strong>${v}</strong></div>`).join('');
+$('#objectMetrics').hidden=!s.showImage;
+let note='Hãy dự đoán đặc điểm của ảnh, rồi tích “Hiện các tia dựng ảnh” để kiểm tra cách dựng.';
+if(s.showRays){
+  const throughO='Từ điểm B, tia đi qua quang tâm O truyền thẳng.';
+  note=s.lens==='conv'
+    ?throughO+' Tia tới song song với trục chính Δ cho tia ló đi qua tiêu điểm F′.'
+    :throughO+' Tia tới song song với trục chính Δ cho tia ló có đường kéo dài đi qua tiêu điểm F.';
+  if(p.props.atInfinity) note+=' Hai tia ló từ B song song với nhau.';
+}
+if(s.showImage){
+  if(p.props.atInfinity) note='Khi d bằng f ở thấu kính hội tụ, hai tia ló từ B song song với nhau. Ảnh của vật ở vô cực.';
+  else{
+    const orientation=p.props.real?'ảnh thật, ngược chiều và':'ảnh ảo, cùng chiều và';
+    const side=p.props.real?'ở phía bên kia thấu kính':'ở cùng phía với vật';
+    note=`Ảnh A′B′ là ${orientation} ${size.toLowerCase()}. Ảnh nằm ${side}.`;
+    if(!p.inBounds) note+=' Ở vị trí vật đang chọn, ảnh nằm ngoài khung hình.';
+  }
+}
+const heading=s.showImage?'Nhận xét về ảnh':s.showRays?'Nhận xét về hai tia dựng ảnh':'Dự đoán đặc điểm của ảnh';
+setStatus('#objectStatus',`${heading} · d = ${s.d} cm · f = ${s.f} cm`,note);
+showQuestion('object',objectQuestion(s));
+}
 $$('[data-object-lens]').forEach(b=>b.onclick=()=>{state.object.lens=b.dataset.objectLens;drawObject()});
 function setObjD(v){state.object.d=clamp(Math.round(v),5,40);drawObject()}
 $('#objectD').oninput=e=>setObjD(+e.target.value);$('#objectF').oninput=e=>{state.object.f=+e.target.value;drawObject()};$('#dMinus').onclick=()=>setObjD(state.object.d-1);$('#dPlus').onclick=()=>setObjD(state.object.d+1);
 $$('[data-preset]').forEach(b=>b.onclick=()=>setObjD(b.dataset.preset==='24'?2*state.object.f:b.dataset.preset==='12'?state.object.f:Number(b.dataset.preset)));
-$('#showObjectRays').onchange=e=>{state.object.showRays=e.target.checked;drawObject()};$('#showObjectLabels').onchange=e=>{state.object.showLabels=e.target.checked;drawObject()};$('#showObjectImage').onchange=e=>{state.object.showImage=e.target.checked;drawObject()};$('#resetObject').onclick=()=>{state.object={lens:'conv',d:30,f:12,showRays:true,showLabels:true,showImage:true};drawObject()};
-const SCR_CASES={convReal:{lens:'conv',d:30,f:12},convVirtual:{lens:'conv',d:8,f:12},divVirtual:{lens:'div',d:20,f:12}};
-function drawScreen(){const s=state.screen,c=SCR_CASES[s.key],p=imageScene({lensType:c.lens,d:c.d,f:c.f,h:60,rays:true,step:4,labels:true,screenAt:s.distance,showScreen:true,eye:s.eye});$('#screenSvg').innerHTML=p.markup;styleActive('[data-screen-case]',s.key,'screenCase');$('#screenPos').value=s.distance;$('#screenVal').textContent=s.distance+' cm';$('#eyeMode').checked=s.eye;
-let status;if(s.eye)status=p.props.virtual?'Quan sát bằng mắt: thấy ảnh ảo cùng chiều vật (không xuất hiện trên màn).':'Quan sát bằng mắt: hình thành ảnh thật ở phía sau thấu kính; dùng màn để hứng ảnh.';
-else if(p.props.virtual)status='Ảnh ảo: di chuyển màn không thể thu được ảnh rõ nét.';
-else if(Math.abs(p.props.di-s.distance)<.65)status='Đã đặt đúng vị trí: ảnh thật hiện rõ nét trên màn.';
-else status='Màn đặt chưa đúng vị trí tạo ảnh; hãy dịch chuyển cho ảnh rõ nét.';
-setStatus('#screenStatus',`Màn cách kính ${s.distance} cm`,status)}
-$$('[data-screen-case]').forEach(b=>b.onclick=()=>{state.screen.key=b.dataset.screenCase;state.screen.eye=false;state.screen.distance=30;drawScreen()});
-$('#screenPos').oninput=e=>{state.screen.distance=+e.target.value;drawScreen()};$('#screenMinus').onclick=()=>{state.screen.distance=clamp(state.screen.distance-1,2,49);drawScreen()};$('#screenPlus').onclick=()=>{state.screen.distance=clamp(state.screen.distance+1,2,49);drawScreen()};$('#eyeMode').onchange=e=>{state.screen.eye=e.target.checked;drawScreen()};$('#screenReset').onclick=()=>{state.screen={key:'convReal',distance:30,eye:false};drawScreen()};
-
-// Teacher image-formation laboratory: geometric rays, movable illuminated object and screen.
-// Thin-lens law; image on the screen only when a real image forms at the screen plane.
-function labSegment(a,b,color='#ff6b78',opacity=1,width=3.2){
- if(!a||!b||![a.x,a.y,b.x,b.y].every(Number.isFinite))return '';
- return `<line x1="${fmt(a.x)}" y1="${fmt(a.y)}" x2="${fmt(b.x)}" y2="${fmt(b.y)}" stroke="${color}" stroke-width="${width}" opacity="${opacity}" stroke-linecap="round"/>`;
-}
-function labGraph(){const q=state.lab,screenX=px(q.screen),xObj=px(-q.d),h=66;
- const img=imageProps(q.lens,q.d,q.f),g=beamPair(q.d,q.f,q.lens,h),real=img.real&&!img.atInfinity;
- const focused=real&&!q.eye&&Math.abs(q.screen-img.di)<=.75;
- let z=bg();
- z+=`<line x1="125" y1="548" x2="1153" y2="548" stroke="#7295aa" stroke-width="11" stroke-linecap="round"/><line x1="125" y1="555" x2="1153" y2="555" stroke="#244056" stroke-width="4"/>`;
- for(let x=180;x<1152;x+=55)z+=`<line x1="${x}" y1="541" x2="${x}" y2="554" stroke="#a6c8d7" stroke-width="1.5"/>`;
- z+=`<rect x="${fmt(xObj-6)}" y="358" width="12" height="187" rx="5" fill="#60798e"/><rect x="${fmt(CX-7)}" y="510" width="14" height="38" rx="4" fill="#6d879a"/>`;
- z+=lens(q.lens,q.f,true,Math.abs(q.d-q.f)<1.8);
- if(q.power){
-  // Retain the same physical source and geometry in ray construction and projected image.
-  z+=arrowVertical(xObj,CY-h,CY,'#6af2af','B','A');
-  z+=`<circle cx="${fmt(xObj)}" cy="${fmt(CY-h)}" r="8" fill="#ffe7a3" filter="url(#glow)" opacity=".65"/>`;
-  if(q.rays){
-   let endX=q.eye?1156:screenX;
-   const tip1={x:endX,y:g.hit.y+g.outM*(endX-CX)};
-   const tip2={x:endX,y:CY+g.mCenter*(endX-CX)};
-   z+=seg(g.src,g.hit,'#ff6979',2.6,false)+seg(g.src,g.origin,'#f7a865',2.5,false);
-   z+=labSegment(g.hit,tip1,'#ff6979',1,3.2)+labSegment(g.origin,tip2,'#f7a865',1,3.2);
-   if(q.eye&&img.virtual&&!img.atInfinity){let imageX=px(img.di),imageY=CY-img.m*h;if(imageX>=15&&imageX<=1150&&imageY>42&&imageY<585){z+=dash(g.hit,{x:imageX,y:imageY})+dash(g.origin,{x:imageX,y:imageY})}}
-  }
- }
- if(q.overlay&&q.power&&!img.atInfinity&&!(focused&&!q.eye)){
-  const xImg=px(img.di),yImg=CY-img.m*h;
-  if(xImg>=32&&xImg<=1150&&yImg>=55&&yImg<=562){
-   z+=`<g opacity=".88">${arrowVertical(xImg,yImg,CY,'#f7ce7e','B′','A′',img.virtual)}</g>`;
-  }
- }
- if(!q.eye){
-  let patch='';
-  if(q.power){
-   if(focused){const height=clamp(Math.abs(img.m)*h,10,155),tip=CY-img.m*h;
-    patch+=`<line x1="${fmt(screenX)}" y1="${fmt(CY)}" x2="${fmt(screenX)}" y2="${fmt(tip)}" stroke="#ffe7a6" stroke-width="9"/>`;
-    patch+=`<circle cx="${fmt(screenX)}" cy="${fmt(tip)}" r="7" fill="#fff9d4"/>`;
-   }else{
-    const yy1=g.hit.y+g.outM*(screenX-CX),yy2=CY+g.mCenter*(screenX-CX);
-    const mean=clamp((yy1+yy2)/2,155,460),blur=clamp(Math.abs(yy1-yy2)/2+7,9,93);
-    patch+=`<ellipse cx="${fmt(screenX)}" cy="${fmt(mean)}" rx="12" ry="${fmt(blur)}" fill="#ffd4a2" opacity=".45" filter="url(#glow)"/>`;
-   }
-  }
-  z+=`<rect data-lab-drag="screen" x="${fmt(screenX-17)}" y="111" width="34" height="420" rx="6" fill="#a8bed0" fill-opacity=".3" stroke="${focused?'#ffd98b':'#d1e3f2'}" stroke-width="4"/>`;
-  z+=patch;
-  z+=`<rect data-lab-drag="screen" x="${fmt(screenX-7)}" y="513" width="14" height="36" rx="3" fill="#a3c2d2"/>`;
-  z+=label(clamp(screenX,730,1060),91,'MÀN HỨNG  ⟷','#d7ecf5','middle',16);
- }
- // Draggable luminous object target is bigger than the graphic for touch access.
- z+=`<rect data-lab-drag="object" x="${fmt(xObj-21)}" y="${fmt(CY-h-35)}" width="42" height="${fmt(h+62)}" fill="transparent"/>`;
- z+=label(clamp(xObj,110,490),108,'VẬT SÁNG AB  ⟷','#97f4c5','middle',16);
- z+=label(1120,45,q.lens==='conv'?'THẤU KÍNH HỘI TỤ':'THẤU KÍNH PHÂN KÌ','#b9eaff','end',16);
- if(q.eye){z+=label(1122,85,'QUAN SÁT BẰNG MẮT – KHÔNG ĐẶT MÀN','#a7e9ef','end',15)}
- if(!q.power){z+=label(1060,137,'NGUỒN SÁNG ĐANG TẮT','#ffc8b5','end',17)}
- return {svg:z,img,focused};
-}
-function labPreviewDrawing(q,gr){
- let v=`<defs><filter id="previewBlur"><feGaussianBlur stdDeviation="5"/></filter></defs><rect width="260" height="142" fill="#0b2236"/>`;
- v+=`<path d="M30 114H230" stroke="#7094aa" stroke-dasharray="5 5" stroke-width="1"/>`;
- if(!q.power){v+=label(130,79,'ĐÈN CHƯA BẬT','#b5cddb','middle',15);return v}
- if(q.eye){
-  if(gr.img.virtual){v+=`<path d="M126 112V49M116 64L126 44L136 64" stroke="#99edb5" stroke-width="5" fill="none"/>`+label(135,49,'B′','#99edb5','start',16)+label(138,124,'A′','#99edb5','start',16)}
-  else{v+=`<path d="M126 50V106M116 94L126 114L136 94" stroke="#ffe0a0" stroke-width="5" fill="none"/>`+label(136,117,'B′','#ffe0a0','start',16)+label(138,47,'A′','#ffe0a0','start',16)}
-  return v;
- }
- if(gr.focused){v+=`<path d="M126 42V106M116 93L126 114L136 93" stroke="#ffe0a0" stroke-width="6" fill="none"/>`+label(142,114,'B′','#ffe0a0','start',16)+label(142,42,'A′','#ffe0a0','start',16)}
- else if(gr.img.virtual){v+=label(130,73,'KHÔNG CÓ ẢNH','#f9c0a9','middle',15)+label(130,92,'HỨNG TRÊN MÀN','#f9c0a9','middle',13)}
- else if(gr.img.atInfinity){v+=label(130,82,'KHÔNG CÓ ẢNH HỮU HẠN','#e6bf87','middle',13)}
- else{v+=`<ellipse cx="130" cy="78" rx="31" ry="49" fill="#ffd3a2" opacity=".43" filter="url(#previewBlur)"/>`+label(130,130,'VỆT SÁNG MỜ','#e6d9bb','middle',12)}
- return v;
-}
-function drawLab(){const q=state.lab,gr=labGraph();$('#labSvg').innerHTML=gr.svg;
- styleActive('[data-lab-lens]',q.lens,'labLens');
- $('#labPower').checked=q.power;$('#labEye').checked=q.eye;$('#labRays').checked=q.rays;$('#labOverlay').checked=q.overlay;
- $('#labF').value=q.f;$('#labFVal').textContent=q.f+' cm';
- $('#labDText').textContent=q.d+' cm';$('#labFText').textContent=q.f+' cm';
- $('#labImageText').textContent=gr.img.atInfinity?'Ở vô cực':gr.img.real?fmt(gr.img.di)+' cm, bên phải':fmt(Math.abs(gr.img.di))+' cm, bên trái';
- let result,detail;
- if(!q.power){result='Nguồn đang tắt';detail='Bật vật sáng AB để bắt đầu thí nghiệm.'}
- else if(gr.img.atInfinity){result='Không có ảnh hữu hạn';detail='Vật ở đúng tiêu điểm của thấu kính hội tụ: các tia ló song song, không thể hứng ảnh rõ trên màn đặt hữu hạn.'}
- else if(q.eye){result=gr.img.real?'Quan sát ảnh thật':'Quan sát ảnh ảo';detail=gr.img.real?'Ảnh thật A′B′ ngược chiều vật, có thể hứng được trên màn khi đặt đúng vị trí.':'Ảnh ảo A′B′ cùng chiều vật, chỉ xác định bằng các đường kéo dài về phía vật; không hứng được trên màn.'}
- else if(gr.img.virtual){result='Không hứng được ảnh ảo';detail='Tia ló không thực sự gặp nhau trên màn. Hãy bật Quan sát bằng mắt để tìm hiểu ảnh ảo.'}
- else if(gr.img.di>45){result='Ảnh ngoài giá';detail='Ảnh thật nằm ngoài phạm vi dịch chuyển màn hiện có. Hãy thay đổi d hoặc f.'}
- else if(gr.focused){result='Ảnh thật rõ nét';detail='Màn đã đặt trùng mặt phẳng ảnh. Ảnh thật A′B′ hiện trên màn, ngược chiều vật.'}
- else{result='Ảnh trên màn chưa rõ';detail='Di chuyển màn sang trái hoặc phải để vị trí màn trùng vị trí ảnh. Chỉ khi đó ảnh thật mới rõ nét.'}
- $('#labResultText').textContent=result;
- $('#labPreview').innerHTML=labPreviewDrawing(q,gr);
- $('#labPreviewHeading').textContent=q.eye?'Cửa sổ quan sát qua thấu kính':'Cửa sổ quan sát màn hứng';
- $('#labPreviewText').textContent=q.eye?(gr.img.virtual?'Thấy ảnh ảo cùng chiều vật; không thể thu trên màn.':'Ảnh thật có thể thu trên màn ở vị trí tương ứng.'):gr.focused?'Ảnh A′B′ ngược chiều vật đã rõ trên màn.':'Chỉ khi màn đặt đúng vị trí tạo ảnh thật mới có ảnh A′B′ rõ nét.';
- setStatus('#labStatus',result,detail);
-}
-$$('[data-lab-lens]').forEach(b=>b.onclick=()=>{state.lab.lens=b.dataset.labLens;drawLab()});
-$('#labF').oninput=e=>{state.lab.f=+e.target.value;drawLab()};
-$('#labPower').onchange=e=>{state.lab.power=e.target.checked;drawLab()};
-$('#labEye').onchange=e=>{state.lab.eye=e.target.checked;drawLab()};
-$('#labRays').onchange=e=>{state.lab.rays=e.target.checked;drawLab()};
-$('#labOverlay').onchange=e=>{state.lab.overlay=e.target.checked;drawLab()};
-$('#labPresetReal').onclick=()=>{state.lab={lens:'conv',d:30,f:12,screen:25,power:true,eye:false,rays:true,overlay:false};drawLab()};
-$('#labPresetVirtual').onclick=()=>{state.lab={lens:'conv',d:8,f:12,screen:25,power:true,eye:false,rays:true,overlay:false};drawLab()};
-$('#labReset').onclick=()=>{state.lab={lens:'conv',d:30,f:12,screen:29,power:true,eye:false,rays:true,overlay:false};drawLab()};
-const labPointer={id:null,type:null};
-$('#labSvg').addEventListener('pointerdown',e=>{const h=e.target.closest('[data-lab-drag]');if(!h)return;if(state.lab.eye&&h.dataset.labDrag==='screen')return;
- e.preventDefault();labPointer.id=e.pointerId;labPointer.type=h.dataset.labDrag;$('#labSvg').setPointerCapture(e.pointerId);$('#labSvg').classList.add('drag-mode')});
-$('#labSvg').addEventListener('pointermove',e=>{if(e.pointerId!==labPointer.id)return;const v=svgXY(e,$('#labSvg'));
- if(labPointer.type==='object')state.lab.d=clamp(Math.round((CX-v.x)/SCALE),6,39);
- if(labPointer.type==='screen')state.lab.screen=clamp(Math.round((v.x-CX)/SCALE),2,45);
- drawLab()});
-function labEndDrag(e){if(e.pointerId!==labPointer.id)return;labPointer.id=null;labPointer.type=null;$('#labSvg').classList.remove('drag-mode')}
-$('#labSvg').addEventListener('pointerup',labEndDrag);$('#labSvg').addEventListener('pointercancel',labEndDrag);
-$('#labSvg').addEventListener('lostpointercapture',()=>{labPointer.id=null;labPointer.type=null;$('#labSvg').classList.remove('drag-mode')});
-
+$('#showObjectRays').onchange=e=>{state.object.showRays=e.target.checked;drawObject()};$('#showObjectLabels').onchange=e=>{state.object.showLabels=e.target.checked;drawObject()};$('#showObjectImage').onchange=e=>{state.object.showImage=e.target.checked;drawObject()};$('#resetObject').onclick=()=>{state.object={...initialObject};drawObject()};
 $('#fullBtn').onclick=()=>{const target=state.tab==='rays'?$('#projectionArea'):$('#pane-'+state.tab+' .board');if(document.fullscreenElement){document.exitFullscreen?.()}else target.requestFullscreen?.().catch(()=>{});};
-// A source-derived standalone teaching view: no forms, scoring, local storage, or server calls.
-alignRay();drawPoint();drawObject();drawScreen();drawLab();
+alignRay();drawPoint();drawObject();
 </script></body></html>
