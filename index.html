@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>EduLab · Thấu kính | Tự luyện dựng ảnh qua thấu kính</title>
+<title>EduLab · Tự luyện về thấu kính</title>
 <style>
 :root{--navy:#123f69;--blue:#16578a;--cyan:#0b9ca6;--line:#ccdfe8;--paper:#f0f6fa;--ink:#14324a;--muted:#527087;--amber:#efb74b;--red:#ee5d68;--green:#168873}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);font:16px/1.45 system-ui,-apple-system,"Segoe UI",Arial,sans-serif;color:var(--ink)}button,input,select{font:inherit}button{cursor:pointer}button:focus-visible,input:focus-visible{outline:3px solid #74dbe5;outline-offset:2px}header{background:#174c7d;color:white;box-shadow:0 4px 18px #0d41632a}.head{max-width:1530px;margin:auto;display:flex;align-items:center;gap:17px;padding:11px 24px}.logo{width:60px;height:60px;object-fit:contain;background:white;border-radius:50%;padding:2px}.school{font-weight:850;font-size:clamp(17px,1.7vw,26px);letter-spacing:.2px;line-height:1.25}.sub{font-size:13px;font-weight:650;color:#d7e9f9;margin-top:3px}.headright{margin-left:auto;display:flex;align-items:center;gap:9px;flex-wrap:wrap}.smallcap{border:1px solid #ffffff60;padding:8px 11px;border-radius:10px;font-size:12px;font-weight:800;white-space:nowrap}.head-btn{border:1px solid #c8e3f59c;background:#ffffff1c;color:white;padding:10px 13px;border-radius:10px;font-weight:750}.wrap{max-width:1510px;padding:19px 24px 44px;margin:auto}.nav{display:flex;gap:9px;flex-wrap:wrap;margin-bottom:14px}.nav button{background:white;color:#21465f;padding:12px 17px;border:1px solid var(--line);border-radius:11px;font-weight:800;min-height:48px}.nav button.active{background:#086f81;border-color:#086f81;color:white;box-shadow:0 3px 10px #007f8840}.pane{display:none}.pane.active{display:block}.titlerow{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin:0 0 12px}.title{margin:0;font-weight:850;font-size:clamp(22px,2.4vw,32px);line-height:1.15}.lead{margin:5px 0 0;color:var(--muted);font-size:15px}.controls{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:10px 0 12px}.control-label{font-weight:800;font-size:13px;color:#305470;margin-right:1px}.btn{min-height:43px;padding:9px 14px;border-radius:11px;border:1px solid #b6d4df;background:#fff;color:#234c67;font-weight:750;transition:background .1s}.btn.active{background:#0b7893;color:#fff;border-color:#0b7893}.btn.primary{background:#087f84;color:#fff;border-color:#087f84}.btn.secondary{background:#ebf6fb}.btn.warn{background:#fce9d7;color:#8c4e12;border-color:#f2cb93}.btn:disabled{opacity:.48;cursor:not-allowed}.workarea{background:#fff;border:1px solid #c5dce6;border-radius:17px;overflow:hidden;box-shadow:0 8px 26px #185a7410}.board{position:relative;background:#0a1d32;overflow:auto;overscroll-behavior-x:contain}.board svg{display:block;width:100%;height:auto;min-width:710px;max-height: min(65vh,690px);aspect-ratio:1200/620;touch-action:pan-x;user-select:none}.board svg.drag-mode{touch-action:none}.hint{font-size:14px;padding:11px 16px;color:#276079;background:#ebf6fa;border-top:1px solid #d5eaf1}.status{font-size:15px;padding:13px 17px;background:#fff;border-top:1px solid #e1edf3;display:flex;gap:12px;align-items:center;flex-wrap:wrap}.status strong{color:#0b7180}.row2{display:grid;grid-template-columns:minmax(280px,1fr) minmax(280px,1fr);gap:12px}.info{border:1px solid #d5e5eb;background:white;border-radius:12px;padding:14px 17px;margin-top:12px}.info h3{margin:0 0 8px;font-size:16px}.info p{margin:3px 0;color:#3a5f78}.badge{display:inline-flex;align-items:center;gap:6px;background:#e8f6f5;border:1px solid #c9e7e7;border-radius:7px;color:#0b727b;padding:5px 9px;font-weight:800;font-size:13px}.sliderline{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.sliderline input{width:clamp(145px,18vw,250px);accent-color:#0c8d9e}.measure{font-weight:900;white-space:nowrap;color:#086e87;min-width:58px}.fieldset{border:1px solid #d5e5eb;border-radius:12px;padding:8px 12px;margin:7px 0;display:flex;gap:9px;flex-wrap:wrap;align-items:center}.fieldset legend{font-weight:850;color:#345774;font-size:13px;padding:0 5px}.config{padding:10px 16px 4px}.tip{font-size:14px;color:#41637b}.seg{display:flex;gap:7px;flex-wrap:wrap}.count{font-weight:800;color:#0b7088}.four{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;margin-top:9px}.metric{background:#f1f8fa;border:1px solid #dcebf1;border-radius:10px;padding:10px 13px}.metric b{display:block;color:#4d7184;font-size:12px}.metric strong{font-size:17px;color:#18465f}.screen-control{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.fancy{appearance:none;width:19px;height:19px;accent-color:#0c8990}.mobile-hint{display:none}.foot{margin-top:20px;color:#66849a;font-size:13px;text-align:center}svg text{font-family:Arial,"Segoe UI",sans-serif;paint-order:stroke fill}.board:fullscreen{background:#071a2f;padding:1.5vh;display:flex;align-items:center;justify-content:center}.board:fullscreen svg{width:100%;height:96vh;max-height:none;min-width:0;object-fit:contain}#projectionArea:fullscreen+.hint{display:none}
@@ -40,23 +40,23 @@
 <p class="start-note">Em hãy lần lượt chọn từng thẻ để trải nghiệm với thấu kính và mở hướng dẫn khi cần.</p>
 <nav class="nav" aria-label="Chọn nội dung tự luyện">
 <button data-tab="rays" class="active" aria-pressed="true">1. Hai tia sáng đặc biệt</button>
-<button data-tab="point" aria-pressed="false">2. Ảnh của điểm sáng</button>
-<button data-tab="object" aria-pressed="false">3. Ảnh của vật AB</button>
+<button data-tab="point" aria-pressed="false">2. Dựng ảnh của điểm sáng</button>
+<button data-tab="object" aria-pressed="false">3. Dựng ảnh của vật AB</button>
 </nav>
 <p class="mobile-hint">Trên điện thoại, vuốt ngang vùng hình để xem toàn bộ sơ đồ.</p>
-<section class="pane active" id="pane-rays"><div class="titlerow"><div><h1 class="title">Tìm hiểu đường truyền của hai tia sáng đặc biệt</h1></div></div>
+<section class="pane active" id="pane-rays"><div class="titlerow"><div><h1 class="title">Hai tia sáng đặc biệt</h1></div></div>
 
 <details class="guide">
 <summary>Hướng dẫn quan sát hai tia sáng đặc biệt</summary>
 <ol>
-<li>Chọn <b>Hội tụ</b> và <b>Tia tới song song với trục chính Δ</b> (Δ là trục chính). Kéo <b>thân đèn LASER</b> lên phía trên trục chính. Bấm <b>Chỉ hiện tia tới</b>, dự đoán hướng tia ló, rồi bấm <b>Hiện tia tới và tia ló</b>. Theo dõi tia ló cắt trục chính tại điểm nào.</li>
-<li>Giữ hướng tia tới song song với trục chính, kéo <b>thân đèn LASER</b> xuống dưới trục chính rồi kéo <b>thấu kính</b> sang phải. Quan sát quang tâm O, hai tiêu điểm và đường truyền của tia. Chọn tiếp <b>Phân kì</b>, chọn phương án dự đoán, bấm <b>Hiện tia tới và tia ló</b> rồi tích <b>Hiện đường kéo dài của tia ló</b>. Tìm điểm mà nét đứt đi qua.</li>
+<li>Chọn <b>Hội tụ</b> và <b>Tia tới song song với trục chính Δ</b> (Δ là trục chính). Kéo nút <b>↑↓</b> trên thân đèn lên phía trên trục chính. Bấm <b>Chỉ hiện tia tới</b>, dự đoán hướng tia ló, rồi bấm <b>Hiện tia tới và tia ló</b>. Theo dõi tia ló cắt trục chính tại điểm nào.</li>
+<li>Giữ hướng tia tới song song với trục chính, kéo nút <b>↑↓</b> trên thân đèn xuống dưới trục chính rồi kéo <b>thấu kính</b> sang phải. Quan sát quang tâm O, hai tiêu điểm và đường truyền của tia. Chọn tiếp <b>Phân kì</b>, chọn phương án dự đoán, bấm <b>Hiện tia tới và tia ló</b>. Quan sát nét đứt xuất hiện cùng tia ló và tìm tiêu điểm mà nét đứt đi qua.</li>
 <li>Chọn <b>Tia tới đi qua quang tâm O</b>, bấm <b>Hiện tia tới và tia ló</b> rồi lần lượt thử với hai loại kính. Mỗi khi đổi loại kính, bấm lại nút hiện tia. So sánh hướng tia tới và tia ló.</li>
 </ol>
 </details>
 <div class="controls"><span class="control-label">Loại thấu kính</span><button data-ray-lens="conv" class="btn active">Hội tụ</button><button data-ray-lens="div" class="btn">Phân kì</button><span class="control-label">Hướng của tia tới</span><button data-kind="parallel" class="btn active">Tia tới song song với trục chính Δ</button><button data-kind="center" class="btn">Tia tới đi qua quang tâm O</button><button class="btn secondary" id="alignRay">Căn lại hướng của tia tới</button></div>
 
-<div class="controls"><button class="btn" id="incidentOnly">Chỉ hiện tia tới</button><button class="btn primary" id="bothRays">Hiện tia tới và tia ló</button><label class="screen-control"><input class="fancy" type="checkbox" id="showExtension">Hiện đường kéo dài của tia ló</label></div>
+<div class="controls"><button class="btn" id="incidentOnly">Chỉ hiện tia tới</button><button class="btn primary" id="bothRays">Hiện tia tới và tia ló</button></div>
 <div class="prediction" aria-label="Câu hỏi dự đoán">
 <label id="rayQuestion" for="rayAnswer"></label>
 <div class="prediction-controls">
@@ -66,10 +66,10 @@
 <p id="rayFeedback" aria-live="polite"></p>
 </div>
 <div class="workarea">
-<p class="laser-tip"><b>Thao tác trên hình:</b> Kéo <b>thân đèn LASER</b> để nâng hoặc hạ đèn. Kéo <b>núm XOAY</b> lên hoặc xuống để đổi hướng tia. Chạm <b>⏻</b> để bật hoặc tắt đèn. Kéo thấu kính sang trái hoặc phải để đổi vị trí.</p>
+<p class="laser-tip"><b>Trên thân đèn:</b> Chạm nút đỏ <b>⏻</b> để bật hoặc tắt. Kéo <b>↻ XOAY</b> lên hoặc xuống để đổi hướng tia. Kéo <b>↑↓</b> để nâng hoặc hạ đèn. Muốn đổi vị trí thấu kính, kéo thấu kính sang trái hoặc phải.</p>
 <div id="projectionArea" class="board"><svg id="raysSvg" viewBox="0 0 1200 620" aria-label="Mô phỏng tia sáng đặc biệt qua thấu kính" role="img"></svg></div><div class="status" id="rayStatus" aria-live="polite"></div></div>
 </section>
-<section class="pane" id="pane-point"><div class="titlerow"><div><h2 class="title">Dựng ảnh của điểm sáng S và của điểm sáng tại tiêu điểm F</h2><p class="lead">Ở đây, d là khoảng cách từ hình chiếu của điểm sáng trên trục chính đến quang tâm O, còn f là độ lớn của tiêu cự.</p></div></div>
+<section class="pane" id="pane-point"><div class="titlerow"><div><h2 class="title">Dựng ảnh của điểm sáng</h2><p class="lead">Ở đây, d là khoảng cách từ hình chiếu của điểm sáng trên trục chính đến quang tâm O, còn f là độ lớn của tiêu cự.</p></div></div>
 
 <details class="guide">
 <summary>Hướng dẫn dựng ảnh của điểm sáng</summary>
@@ -92,7 +92,7 @@
 </div>
 <div class="workarea"><div class="board"><svg id="pointSvg" viewBox="0 0 1200 620" role="img" aria-label="Hình dựng ảnh của điểm sáng S hoặc điểm sáng tại F"></svg></div><div class="status" id="pointStatus" aria-live="polite"></div></div>
 </section>
-<section class="pane" id="pane-object"><div class="titlerow"><div><h2 class="title">Dựng ảnh A′B′ của vật sáng AB</h2><p class="lead">Vật sáng AB màu xanh, với A nằm trên trục chính. Khi bật kết quả, ảnh A′B′ được biểu diễn bằng mũi tên màu vàng nếu nằm trong khung hình.</p></div></div>
+<section class="pane" id="pane-object"><div class="titlerow"><div><h2 class="title">Dựng ảnh của vật AB</h2><p class="lead">Vật sáng AB màu xanh, với A nằm trên trục chính. Khi bật kết quả, ảnh A′B′ được biểu diễn bằng mũi tên màu vàng nếu nằm trong khung hình.</p></div></div>
 
 <details class="guide">
 <summary>Hướng dẫn dựng ảnh của vật AB</summary>
@@ -131,7 +131,7 @@ const CX=600,CY=315,SCALE=11,XMIN=16,XMAX=1186,YMIN=43,YMAX=584;
 const initialObject = {lens:'conv',d:30,f:12,showRays:false,showLabels:true,showImage:false};
 const state = {
   tab:'rays',
-  ray:{lens:'conv',lensX:CX,kind:'parallel',sourceY:CY-8*SCALE,angle:0,phase:0,extension:false},
+  ray:{lens:'conv',lensX:CX,kind:'parallel',sourceY:CY-8*SCALE,angle:0,phase:0},
   point:{key:'convReal',step:0},
   object:{...initialObject}
 };
@@ -157,6 +157,12 @@ z+=`<line x1="${fmt(a.x)}" y1="${fmt(a.y)}" x2="${fmt(b.x)}" y2="${fmt(b.y)}" st
 if(arrow){const t=.55,ux=b.x-a.x,uy=b.y-a.y,mag=Math.hypot(ux,uy);if(mag>15){const x=a.x+ux*t,y=a.y+uy*t,ang=Math.atan2(uy,ux)*180/Math.PI;z+=`<path d="M-10 -5L0 0L-10 5" fill="none" stroke="${color}" stroke-width="2.5" transform="translate(${fmt(x)} ${fmt(y)}) rotate(${fmt(ang)})"/>`}}
 return z}
 function dash(a,b,color='#ae9cfa'){return `<line x1="${fmt(a.x)}" y1="${fmt(a.y)}" x2="${fmt(b.x)}" y2="${fmt(b.y)}" stroke="${color}" stroke-width="2.7" stroke-dasharray="9 7"/>`}
+function extensionThroughFocus(hit,focalX){
+ const focalDistance=hit.x-focalX;
+ const pastFocus=24;
+ const y=CY+(CY-hit.y)*pastFocus/focalDistance;
+ return dash(hit,{x:focalX-pastFocus,y});
+}
 function endpoint(origin,slope,right=true){const x=right?XMAX:XMIN;let y=origin.y+slope*(x-origin.x);if(y<YMIN || y>YMAX){let yCut=clamp(y,YMIN,YMAX);let dx=(yCut-origin.y)/(Math.abs(slope)<1e-9?1:slope);return {x:clamp(origin.x+dx,XMIN,XMAX),y:yCut}}return {x,y}}
 function arrowVertical(x,yTip,baseY,color,labelTip,labelBase,dashed=false){const p={x,y:baseY},q={x,y:yTip};if(Math.abs(yTip-baseY)<2)return '';let line=`<line x1="${fmt(x)}" y1="${fmt(baseY)}" x2="${fmt(x)}" y2="${fmt(yTip)}" stroke="${color}" stroke-width="5" ${dashed?'stroke-dasharray="8 6"':''}/>`;let dir=yTip<baseY?-1:1;
 line+=`<path d="M${fmt(x-10)} ${fmt(yTip-dir*13)}L${fmt(x)} ${fmt(yTip)}L${fmt(x+10)} ${fmt(yTip-dir*13)}" fill="none" stroke="${color}" stroke-width="4"/>`;
@@ -171,10 +177,17 @@ function imageScene({lensType,d,f,h=66,point=false,step=4,rays=true,labels=true}
  const ray1=endpoint(hit,g.outM),ray2=endpoint(g.origin,g.mCenter);
  if(point)z+=dot(source.x,source.y,'#6be0b3',6)+label(source.x-12,source.y-19,'S','#8fe3bd','end',21);
  else z+=arrowVertical(source.x,source.y,CY,'#70e9aa','B','A');
- if(rays&&step>=1){z+=seg(source,hit)+seg(hit,ray1)}
+ if(rays&&step>=1){
+   z+=seg(source,hit)+seg(hit,ray1);
+   if(lensType==='div') z+=extensionThroughFocus(hit,px(-f));
+ }
  if(rays&&step>=2){z+=seg(source,g.origin,'#f9ab71')+seg(g.origin,ray2,'#f9ab71')}
  const inBounds=Number.isFinite(imgX)&&imgX>=35&&imgX<=1165&&imgY>=45&&imgY<=575;
- if(!q.atInfinity && q.virtual && rays&&step>=3){z+=dash(hit,{x:imgX,y:imgY})+dash(g.origin,{x:imgX,y:imgY})}
+ if(q.virtual&&rays&&step>=3){
+   const image={x:imgX,y:imgY};
+   if(lensType==='conv') z+=dash(hit,image);
+   z+=dash(g.origin,image);
+ }
  if(!q.atInfinity&&step>=4&&inBounds){if(point){z+=dot(imgX,imgY,'#ffe19a',7)+label(imgX+11,imgY-12,'S′','#ffe19a','start',23)}else z+=arrowVertical(imgX,imgY,CY,'#ffd080','B′','A′',q.virtual)}
  if(q.atInfinity&&step>=3)z+=label(1015,112,'TIA LÓ SONG SONG','#ffd385','end',19);
  else if(step>=4&&!inBounds)z+=label(1050,112,'ẢNH NẰM NGOÀI KHUNG QUAN SÁT','#ffd385','end',18);
@@ -279,45 +292,50 @@ function objectQuestion({lens,d,f}){
   if(d===2*f) return 'objDouble';
   return 'objFar';
 }
+const LASER_PIVOT_X=105, LASER_TIP_X=269;
 function rayFromAngle(){
   const s=state.ray, rad=s.angle*Math.PI/180;
-  const src={x:105+78*Math.cos(rad),y:s.sourceY+78*Math.sin(rad)};
+  const tipDistance=LASER_TIP_X-LASER_PIVOT_X;
+  const src={x:LASER_PIVOT_X+tipDistance*Math.cos(rad),y:s.sourceY+tipDistance*Math.sin(rad)};
   const m=Math.tan(rad), yHit=src.y+(s.lensX-src.x)*m;
   const mOut=m-(yHit-CY)/(s.lens==='conv'?12*SCALE:-12*SCALE);
   return {src,hit:{x:s.lensX,y:yHit},m,mOut,reachesLens:yHit>=123&&yHit<=508};
 }
 function centerRayAngle(){
-  return Math.atan2(CY-state.ray.sourceY,state.ray.lensX-105)*180/Math.PI;
+  return Math.atan2(CY-state.ray.sourceY,state.ray.lensX-LASER_PIVOT_X)*180/Math.PI;
 }
 function alignRay(kind=state.ray.kind){const s=state.ray;s.kind=kind;s.angle=kind==='parallel'?0:centerRayAngle();s.phase=0;drawRays()}
 function drawRays(){const s=state.ray;styleActive('[data-ray-lens]',s.lens,'rayLens');styleActive('[data-kind]',s.kind,'kind');const R=rayFromAngle(),aligned=s.kind==='parallel'?Math.abs(R.m)<1e-8:Math.abs(R.hit.y-CY)<1e-6;
 let z=bg()+lens(s.lens,12,true,false,s.lensX);z+=`<line x1="50" y1="538" x2="1150" y2="538" stroke="#8099ad" stroke-opacity=".34" stroke-width="9"/><line x1="145" y1="${fmt(s.sourceY+28)}" x2="145" y2="533" stroke="#6e8ba1" stroke-width="7"/>`;
 if(s.phase>=1){z+=seg(R.src,R.reachesLens?R.hit:endpoint(R.src,R.m))}
 if(s.phase>=2&&R.reachesLens){z+=seg(R.hit,endpoint(R.hit,R.mOut))}
-if(s.lens==='div'&&s.extension&&s.phase===2&&aligned&&s.kind==='parallel'&&s.sourceY!==CY){z+=dash(R.hit,{x:s.lensX-12*SCALE,y:CY})}
+if(s.lens==='div'&&s.phase===2&&R.reachesLens&&Math.abs(R.m)<1e-8&&s.sourceY!==CY){
+  z+=extensionThroughFocus(R.hit,s.lensX-12*SCALE);
+}
 const y=s.sourceY;
 z+=`<rect data-laser="lens" x="${s.lensX-38}" y="123" width="76" height="385" fill="transparent"/>`;
-z+=`<g data-laser="move" transform="rotate(${fmt(s.angle)} 105 ${y})">
-<rect x="48" y="${y-37}" width="143" height="74" rx="15" fill="transparent"/>
-<rect x="55" y="${y-26}" width="114" height="52" rx="14" fill="#30475b" stroke="#b8d3e3" stroke-width="2.6"/>
-<rect x="163" y="${y-13}" width="20" height="26" rx="5" fill="#243442" stroke="#d4dce6" stroke-width="2"/>
-<circle cx="183" cy="${y}" r="5" fill="${s.phase?'#ff5361':'#718897'}"/>
-<text x="109" y="${y+7}" text-anchor="middle" fill="#e8f5ff" font-size="21" font-weight="bold" pointer-events="none">LASER</text>
-</g>`;
-z+=`<g data-laser="angle">
-<circle cx="105" cy="${y-82}" r="37" fill="transparent"/>
-<circle cx="105" cy="${y-82}" r="35" fill="#153e50" stroke="#9be0e0" stroke-width="2.6"/>
-<text x="105" y="${y-76}" text-anchor="middle" fill="#ecffff" font-size="18" font-weight="bold" pointer-events="none">XOAY</text>
-</g>`;
-z+=`<g data-laser="power">
-<circle cx="105" cy="${y+82}" r="37" fill="transparent"/>
-<circle cx="105" cy="${y+82}" r="35" fill="${s.phase?'#b83e50':'#176f69'}" stroke="#d8eeee" stroke-width="2.6"/>
-<text x="105" y="${y+94}" text-anchor="middle" fill="#fff" font-size="33" pointer-events="none">⏻</text>
+z+=`<g transform="rotate(${fmt(s.angle)} ${LASER_PIVOT_X} ${y})">
+<rect x="23" y="${y-43}" width="230" height="86" rx="18" fill="#30475b" stroke="#b8d3e3" stroke-width="2.6"/>
+<rect x="250" y="${y-15}" width="19" height="30" rx="5" fill="#243442" stroke="#d4dce6" stroke-width="2"/>
+<circle cx="${LASER_TIP_X}" cy="${y}" r="5" fill="${s.phase?'#ff5361':'#718897'}"/>
+<g data-laser="power" aria-label="Bật hoặc tắt đèn laser">
+<rect x="27" y="${y-38}" width="69" height="76" rx="11" fill="transparent"/>
+<circle cx="61" cy="${y}" r="27" fill="${s.phase?'#df3448':'#9f263c'}" stroke="#ffd0d6" stroke-width="2.6"/>
+<text x="61" y="${y+10}" text-anchor="middle" fill="#fff" font-size="30" pointer-events="none">⏻</text>
+</g>
+<g data-laser="angle" aria-label="Kéo để xoay đèn laser">
+<rect x="102" y="${y-38}" width="72" height="76" rx="11" fill="#173c50" stroke="#8ed5e0" stroke-width="1.8"/>
+<text x="138" y="${y+1}" text-anchor="middle" fill="#e4fbff" font-size="26" font-weight="bold" pointer-events="none">↻</text>
+<text x="138" y="${y+24}" text-anchor="middle" fill="#e4fbff" font-size="17" font-weight="bold" pointer-events="none">XOAY</text>
+</g>
+<g data-laser="move" aria-label="Kéo để nâng hoặc hạ đèn laser">
+<rect x="180" y="${y-38}" width="68" height="76" rx="11" fill="#173c50" stroke="#8ed5e0" stroke-width="1.8"/>
+<path d="M214 ${y-22}v44m-9-35 9-9 9 9m-18 26 9 9 9-9" fill="none" stroke="#e8faff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
+</g>
 </g>`;
 z+=label(1110,586,aligned?'HƯỚNG TIA ĐÃ CĂN ĐÚNG':'ĐANG QUAN SÁT HƯỚNG TỰ DO',aligned?'#91ead4':'#ffd293','end',16);
 $('#raysSvg').innerHTML=z;
 $('#raysSvg').style.cursor='crosshair';
-$('#showExtension').disabled=!(s.lens==='div'&&s.kind==='parallel');$('#showExtension').checked=s.extension;
 let heading='Nguồn sáng đang tắt';
 let observation='Bấm “Chỉ hiện tia tới” để xem hướng chiếu và dự đoán đường đi của tia ló.';
 if(s.phase){
@@ -339,7 +357,6 @@ if(s.phase){
     observation=s.lens==='conv'
       ?'Khi tia tới song song với trục chính Δ chiếu vào thấu kính hội tụ, tia ló đi qua tiêu điểm F′ ở phía bên kia thấu kính.'
       :'Khi tia tới song song với trục chính Δ chiếu vào thấu kính phân kì, đường kéo dài của tia ló đi qua tiêu điểm F ở phía nguồn sáng.';
-    if(s.lens==='div'&&!s.extension) observation+=' Tích “Hiện đường kéo dài của tia ló” để quan sát nét đứt.';
   }
 }
 setStatus('#rayStatus',heading,observation);
@@ -347,9 +364,9 @@ showQuestion('ray',s.kind==='center'?'rayCenter':s.lens==='conv'?'rayConv':'rayD
 }
 function powerRay(next){state.ray.phase=next===undefined?(state.ray.phase?0:2):next;drawRays()}
 $$('[data-tab]').forEach(b=>b.onclick=()=>{state.tab=b.dataset.tab;$$('.pane').forEach(p=>p.classList.toggle('active',p.id==='pane-'+state.tab));styleActive('[data-tab]',state.tab,'tab');if(state.tab==='rays')drawRays();if(state.tab==='point')drawPoint();if(state.tab==='object')drawObject();window.scrollTo({top:0,behavior:'smooth'})});
-$$('[data-ray-lens]').forEach(b=>b.onclick=()=>{state.ray.lens=b.dataset.rayLens;state.ray.extension=false;state.ray.phase=0;alignRay()});
+$$('[data-ray-lens]').forEach(b=>b.onclick=()=>{state.ray.lens=b.dataset.rayLens;state.ray.phase=0;alignRay()});
 $$('[data-kind]').forEach(b=>b.onclick=()=>alignRay(b.dataset.kind));
-$('#alignRay').onclick=()=>alignRay();$('#incidentOnly').onclick=()=>powerRay(1);$('#bothRays').onclick=()=>powerRay(2);$('#showExtension').onchange=e=>{state.ray.extension=e.target.checked;drawRays()};
+$('#alignRay').onclick=()=>alignRay();$('#incidentOnly').onclick=()=>powerRay(1);$('#bothRays').onclick=()=>powerRay(2);;
 const rayDrag={id:null,type:null,startX:0,startY:0,sourceY:0,angle:0,lensX:0};
 function svgXY(ev,svg){let pt=svg.createSVGPoint();pt.x=ev.clientX;pt.y=ev.clientY;return pt.matrixTransform(svg.getScreenCTM().inverse())}
 const raysBoard=$('#raysSvg');
@@ -428,7 +445,7 @@ function drawPoint(){
     instruction=POINT_TEXT[step];
     if(step===1) instruction+=lensType==='conv'
       ?' Tia ló đi qua tiêu điểm F′ ở phía bên kia thấu kính.'
-      :' Đường kéo dài của tia ló đi qua tiêu điểm F ở phía điểm sáng.';
+      :' Đường nét đứt kéo dài tia ló ngược về phía điểm sáng và đi qua tiêu điểm F.';
     if(step===3) instruction=scene.props.real
       ?'Hai tia ló gặp nhau ở phía bên kia thấu kính. Hãy dự đoán giao điểm trước khi hiện kí hiệu S′.'
       :'Hai tia ló phân kì. Hai đường nét đứt kéo dài ngược về phía điểm sáng cắt nhau tại vị trí của ảnh ảo.';
